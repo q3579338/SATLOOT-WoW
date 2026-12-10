@@ -1,0 +1,617 @@
+IXIC	纳斯达克综合指数	points	word	纳斯达克指数,纳斯达克,纳指,纳斯达克综指,纳综指	usIXIC
+NDX	纳斯达克100指数	points	word	纳斯达克100,纳指100,纳指100指数	usNDX
+SOX	费城半导体指数	points	word	费城半导体,费半指数,费半	gb_sox
+SPX	标普500指数	points	word	标普500,标普五百,标准普尔500指数	usINX
+DJI	道琼斯工业平均指数	points	word	道琼斯,道琼斯指数,道指,道琼斯工业指数	usDJI
+HSI	恒生指数	points	word	恒指	hkHSI
+HSTECH	恒生科技指数	points	word	恒生科技,恒科指数	hkHSTECH
+HSCEI	恒生中国企业指数	points	word	恒生国企指数	hkHSCEI
+DXY	美元指数	points	word	美指	DINIW
+XAUUSD	现货黄金	metal	word	黄金,伦敦金,国际金价,国际黄金,金价,现货金	hf_XAU
+XAGUSD	现货白银	metal	word	白银,伦敦银,国际银价,国际白银,银价,现货银	hf_XAG
+GC	纽约黄金期货	metal	prefix	纽约黄金,COMEX黄金,美黄金	hf_GC
+WTI	WTI原油期货	oil	word	纽约原油,美原油,WTI原油	hf_CL
+BRENT	布伦特原油期货	oil	word	布伦特原油,布油	hf_OIL
+NG	美国天然气期货	gas	prefix	美国天然气	hf_NG
+US10Y	10年期美债收益率	yield	word	美债10年收益率,美债10年期收益率,10年美债收益率,10年期美债,10年美债,美债10年,美债10年期,十年期美债收益率,十年期美债,十年美债,美债十年收益率,美国10年期国债收益率,10年期美国国债收益率,美十债,美债十年期收益率,十年美债收益率,美债10Y,美债十年,美债10年收益	rate10Y
+US2Y	2年期美债收益率	yield	word	美债2年收益率,美债2年期收益率,2年美债收益率,2年期美债,2年美债,美债2年,美债2年期,两年期美债收益率,两年期美债,两年美债,美债两年收益率,美国2年期国债收益率,2年期美国国债收益率	rate2Y
+US5Y	5年期美债收益率	yield	word	美债5年收益率,美债5年期收益率,5年美债收益率,5年期美债,5年美债,美债5年,美债5年期,五年期美债收益率,五年期美债,五年美债,美债五年收益率,美国5年期国债收益率,5年期美国国债收益率	rate5Y
+US30Y	30年期美债收益率	yield	word	美债30年收益率,美债30年期收益率,30年美债收益率,30年期美债,30年美债,美债30年,美债30年期,三十年期美债收益率,三十年期美债,三十年美债,美债三十年收益率,美国30年期国债收益率,30年期美国国债收益率	rate30Y
+US1M	1个月期美债收益率	yield	word	美债1个月收益率,美债1个月期收益率,1个月美债收益率,1个月期美债,1个月美债,美债1个月,美债1个月期,一个月期美债收益率,一个月期美债,一个月美债,美债一个月收益率,美国1个月期国债收益率,1个月期美国国债收益率	rate1M
+US3M	3个月期美债收益率	yield	word	美债3个月收益率,美债3个月期收益率,3个月美债收益率,3个月期美债,3个月美债,美债3个月,美债3个月期,三个月期美债收益率,三个月期美债,三个月美债,美债三个月收益率,美国3个月期国债收益率,3个月期美国国债收益率	rate3M
+US6M	6个月期美债收益率	yield	word	美债6个月收益率,美债6个月期收益率,6个月美债收益率,6个月期美债,6个月美债,美债6个月,美债6个月期,六个月期美债收益率,六个月期美债,六个月美债,美债六个月收益率,美国6个月期国债收益率,6个月期美国国债收益率	rate6M
+US1Y	1年期美债收益率	yield	word	美债1年收益率,美债1年期收益率,1年美债收益率,1年期美债,1年美债,美债1年,美债1年期,一年期美债收益率,一年期美债,一年美债,美债一年收益率,美国1年期国债收益率,1年期美国国债收益率	rate1Y
+US3Y	3年期美债收益率	yield	word	美债3年收益率,美债3年期收益率,3年美债收益率,3年期美债,3年美债,美债3年,美债3年期,三年期美债收益率,三年期美债,三年美债,美债三年收益率,美国3年期国债收益率,3年期美国国债收益率	rate3Y
+US7Y	7年期美债收益率	yield	word	美债7年收益率,美债7年期收益率,7年美债收益率,7年期美债,7年美债,美债7年,美债7年期,七年期美债收益率,七年期美债,七年美债,美债七年收益率,美国7年期国债收益率,7年期美国国债收益率	rate7Y
+US20Y	20年期美债收益率	yield	word	美债20年收益率,美债20年期收益率,20年美债收益率,20年期美债,20年美债,美债20年,美债20年期,二十年期美债收益率,二十年期美债,二十年美债,美债二十年收益率,美国20年期国债收益率,20年期美国国债收益率	rate20Y
+USDCNH	美元兑离岸人民币	fx	word	离岸人民币,离岸汇率	fx_susdcnh
+USDCNY	美元兑在岸人民币	fx	word	美元兑人民币,在岸人民币	fx_susdcny
+EURUSD	欧元兑美元	fx	word		fx_seurusd
+USDJPY	美元兑日元	fx	word		fx_susdjpy
+GBPUSD	英镑兑美元	fx	word		fx_sgbpusd
+AUDUSD	澳元兑美元	fx	word		fx_saudusd
+USDCAD	美元兑加元	fx	word		fx_susdcad
+USDCHF	美元兑瑞郎	fx	word		fx_susdchf
+HKDCNY	港元兑人民币	fx	word	港币兑人民币	fx_shkdcny
+EURCNY	欧元兑人民币	fx	word		fx_seurcny
+JPYCNY	日元兑人民币	fx	word		fx_sjpycny
+GBPCNY	英镑兑人民币	fx	word		fx_sgbpcny
+AUDCNY	澳元兑人民币	fx	word		fx_saudcny
+NVDA	英伟达	equity	word	NVIDIA,英伟达公司,NIVIDA	usNVDA
+AAPL	苹果	equity	word	苹果公司	usAAPL
+MSFT	微软	equity	word	微软公司	usMSFT
+TSLA	特斯拉	equity	word	特斯拉公司	usTSLA
+GOOGL	谷歌-A	equity	word	谷歌A,谷歌A类股	usGOOGL
+GOOG	谷歌-C	equity	word	谷歌C,谷歌C类股	usGOOG
+AMZN	亚马逊	equity	word		usAMZN
+META	Meta Platforms	equity	prefix	脸书	usMETA
+AVGO	博通	equity	word	博通公司	usAVGO
+AMD	超威半导体	equity	word	超微半导体	usAMD
+TSM	台积电	equity	word	台积电美股	usTSM
+INTC	英特尔	equity	word		usINTC
+ASML	阿斯麦	equity	word	阿斯麦尔	usASML
+ARM	安谋	equity	prefix	安谋控股	usARM
+MU	美光科技	equity	prefix	美光	usMU
+QCOM	高通	equity	word	高通公司	usQCOM
+TXN	德州仪器	equity	solo		usTXN
+ADI	亚德诺	equity	solo		usADI
+AMAT	应用材料	equity	word		usAMAT
+LRCX	泛林集团	equity	word		usLRCX
+KLAC	科磊	equity	word		usKLAC
+MRVL	迈威尔科技	equity	word		usMRVL
+MCHP	微芯科技	equity	solo		usMCHP
+NXPI	恩智浦	equity	word		usNXPI
+ON	安森美半导体	equity	prefix		usON
+STM	意法半导体	equity	solo		usSTM
+GFS	GlobalFoundries	equity	prefix		usGFS
+TER	泰瑞达	equity	solo		usTER
+MPWR	美国芯源	equity	solo		usMPWR
+SWKS	思佳讯	equity	solo		usSWKS
+QRVO	Qorvo	equity	solo		usQRVO
+WDC	西部数据	equity	solo		usWDC
+STX	希捷科技	equity	solo		usSTX
+SNDK	闪迪	equity	word		usSNDK
+SMCI	超微电脑	equity	word	超微计算机	usSMCI
+DELL	戴尔科技	equity	solo		usDELL
+HPQ	惠普	equity	prefix		usHPQ
+HPE	慧与	equity	solo		usHPE
+IBM	IBM	equity	word		usIBM
+CSCO	思科	equity	word		usCSCO
+ANET	Arista Networks	equity	solo		usANET
+ACN	埃森哲	equity	solo		usACN
+ORCL	甲骨文	equity	word		usORCL
+ADBE	Adobe	equity	word		usADBE
+CRM	赛富时	equity	solo		usCRM
+NOW	现在服务公司	equity	prefix		usNOW
+SAP	思爱普	equity	solo		usSAP
+INTU	财捷	equity	solo		usINTU
+SNPS	新思科技	equity	word		usSNPS
+CDNS	铿腾电子	equity	word		usCDNS
+APP	Applovin	equity	prefix		usAPP
+PANW	派拓网络	equity	word		usPANW
+CRWD	CrowdStrike	equity	word		usCRWD
+FTNT	飞塔信息	equity	solo		usFTNT
+ZS	Zscaler	equity	prefix		usZS
+NET	科赋锐	equity	prefix		usNET
+DDOG	Datadog	equity	prefix		usDDOG
+SNOW	Snowflake	equity	solo		usSNOW
+PLTR	Palantir	equity	word	帕兰提尔	usPLTR
+MDB	Mongodb	equity	solo		usMDB
+TEAM	Atlassian Corporation	equity	prefix		usTEAM
+WDAY	Workday	equity	solo		usWDAY
+SHOP	Shopify	equity	prefix		usSHOP
+UBER	优步	equity	solo		usUBER
+ABNB	爱彼迎	equity	solo		usABNB
+NFLX	奈飞	equity	word	网飞	usNFLX
+SPOT	Spotify Technology S.A.	equity	prefix		usSPOT
+DIS	迪士尼	equity	prefix		usDIS
+RBLX	罗布乐思	equity	word		usRBLX
+RDDT	红迪网	equity	word		usRDDT
+PINS	缤趣	equity	solo		usPINS
+SNAP	Snap	equity	prefix		usSNAP
+TTD	萃弈	equity	prefix		usTTD
+EA	艺电	equity	prefix		usEA
+TTWO	Take-Two互动软件	equity	solo		usTTWO
+U	Unity Software	equity	prefix		usU
+PATH	Uipath	equity	prefix		usPATH
+AI	C3.ai	equity	prefix		usAI
+IONQ	Ionq	equity	word		usIONQ
+RGTI	Rigetti Computing	equity	solo		usRGTI
+QBTS	D-Wave Quantum	equity	solo		usQBTS
+QUBT	Quantum Computing	equity	solo		usQUBT
+OKTA	Okta	equity	prefix		usOKTA
+DOCU	Docusign	equity	solo		usDOCU
+ZM	Zoom通讯	equity	prefix		usZM
+TWLO	Twilio	equity	solo		usTWLO
+HUBS	Hubspot	equity	solo		usHUBS
+FSLY	Fastly	equity	solo		usFSLY
+AKAM	阿克迈	equity	solo		usAKAM
+DUOL	多邻国	equity	solo		usDUOL
+ADSK	欧特克	equity	solo		usADSK
+XYZ	Block	equity	solo		usXYZ
+COIN	Coinbase	equity	prefix		usCOIN
+HOOD	Robinhood Markets	equity	prefix		usHOOD
+MSTR	Strategy	equity	word	微策略	usMSTR
+MARA	Mara Holdings	equity	solo		usMARA
+RIOT	Riot Platforms	equity	prefix		usRIOT
+CLSK	Cleanspark	equity	solo		usCLSK
+IREN	Iren Limited	equity	solo		usIREN
+HUT	Hut 8 Corp.	equity	prefix		usHUT
+CORZ	Core Scientific	equity	solo		usCORZ
+CRWV	CoreWeave	equity	word		usCRWV
+NBIS	Nebius集团	equity	word		usNBIS
+APLD	Applied Digital Corporation	equity	solo		usAPLD
+VRT	维谛技术	equity	solo		usVRT
+DLR	数字房地产信托公司	equity	prefix		usDLR
+EQIX	易昆尼克斯	equity	solo		usEQIX
+GLW	康宁	equity	solo		usGLW
+APH	安费诺	equity	prefix		usAPH
+COHR	Coherent Corp.	equity	solo		usCOHR
+LITE	Lumentum	equity	solo		usLITE
+CIEN	Ciena科技	equity	solo		usCIEN
+ALAB	Astera Labs	equity	solo		usALAB
+CRDO	Credo科技	equity	solo		usCRDO
+AMKR	艾马克技术	equity	solo		usAMKR
+LSCC	莱迪思半导体	equity	solo		usLSCC
+RMBS	Rambus	equity	solo		usRMBS
+CAMT	康特科技	equity	solo		usCAMT
+ACLS	亚舍立科技	equity	solo		usACLS
+AEIS	先进能源工业	equity	solo		usAEIS
+FORM	Formfactor	equity	prefix		usFORM
+LUMN	Lumen Technologies	equity	solo		usLUMN
+SOFI	Sofi Technologies	equity	word		usSOFI
+PYPL	Paypal	equity	solo		usPYPL
+AFRM	Affirm Holdings	equity	solo		usAFRM
+DASH	Doordash	equity	prefix		usDASH
+EBAY	eBay	equity	solo		usEBAY
+FISV	费哲金融服务	equity	solo		usFISV
+FIS	繁德信息技术	equity	solo		usFIS
+INFY	印孚瑟斯	equity	solo		usINFY
+SE	冬海集团	equity	prefix		usSE
+GRAB	Grab Holdings Limited	equity	solo		usGRAB
+MELI	美客多	equity	solo		usMELI
+CPNG	酷澎	equity	solo		usCPNG
+TOST	Toast	equity	prefix		usTOST
+BULL	微牛	equity	prefix		usBULL
+FIG	Figma	equity	prefix		usFIG
+TEM	Tempus AI	equity	solo		usTEM
+HIMS	Hims & Hers Health	equity	prefix		usHIMS
+RKLB	Rocket Lab	equity	word		usRKLB
+ASTS	AST SpaceMobile	equity	word		usASTS
+OPEN	Opendoor	equity	prefix		usOPEN
+RIVN	Rivian Automotive	equity	word		usRIVN
+LCID	Lucid Group	equity	solo		usLCID
+F	福特汽车	equity	prefix		usF
+GM	通用汽车	equity	prefix		usGM
+GME	游戏驿站	equity	word		usGME
+AMC	AMC院线	equity	prefix		usAMC
+BABA	阿里巴巴	adr	word		usBABA
+PDD	拼多多	adr	word		usPDD
+JD	京东	adr	prefix		usJD
+BIDU	百度	adr	word		usBIDU
+BILI	哔哩哔哩	adr	word	哔哩哔哩美股	usBILI
+NTES	网易	adr	word	网易美股	usNTES
+TCOM	携程	adr	word		usTCOM
+BEKE	贝壳	adr	solo		usBEKE
+LI	理想汽车	adr	prefix		usLI
+NIO	蔚来	adr	word		usNIO
+XPEV	小鹏集团	adr	word	小鹏汽车	usXPEV
+FUTU	富途控股	adr	word	富途	usFUTU
+TIGR	老虎证券	adr	word		usTIGR
+TME	腾讯音乐	adr	word		usTME
+ZTO	中通快递	adr	solo		usZTO
+YUMC	百胜中国	adr	word		usYUMC
+EDU	新东方	adr	solo		usEDU
+TAL	好未来	adr	solo		usTAL
+IQ	爱奇艺	adr	prefix		usIQ
+WB	微博	adr	prefix		usWB
+VIPS	唯品会	adr	word		usVIPS
+BZ	BOSS直聘	adr	prefix		usBZ
+MNSO	名创优品	adr	word		usMNSO
+HTHT	华住	adr	solo		usHTHT
+YMM	满帮	adr	solo		usYMM
+QFIN	奇富科技	adr	word		usQFIN
+DQ	大全新能源	adr	prefix		usDQ
+JKS	晶科控股	adr	solo		usJKS
+CSIQ	阿特斯太阳能	adr	word		usCSIQ
+GOTU	高途	adr	solo		usGOTU
+ZH	知乎	adr	prefix		usZH
+LU	陆金所控股	adr	prefix		usLU
+VNET	世纪互联	adr	solo		usVNET
+GDS	万国数据	adr	solo		usGDS
+KC	金山云	adr	prefix		usKC
+EH	亿航智能	adr	prefix		usEH
+PONY	小马智行	adr	prefix		usPONY
+WRD	文远知行	adr	solo		usWRD
+HSAI	禾赛	adr	word		usHSAI
+HUIZ	慧择	adr	solo		usHUIZ
+SOHU	搜狐	adr	word		usSOHU
+YSG	逸仙电商	adr	solo		usYSG
+ATAT	亚朵集团	adr	solo		usATAT
+RLX	雾芯科技	adr	solo		usRLX
+BRK.B	伯克希尔B	equity	solo	伯克希尔B类	usBRK.B
+JPM	摩根大通	equity	word	摩根大通	usJPM
+BAC	美国银行	equity	word		usBAC
+WFC	富国银行	equity	word		usWFC
+C	花旗集团	equity	prefix		usC
+GS	高盛	equity	prefix		usGS
+MS	摩根士丹利	equity	prefix		usMS
+SCHW	嘉信理财	equity	solo		usSCHW
+BLK	贝莱德	equity	solo		usBLK
+AXP	美国运通	equity	prefix		usAXP
+V	Visa	equity	prefix		usV
+MA	万事达	equity	prefix		usMA
+COF	第一资本信贷	equity	solo		usCOF
+CME	芝加哥商品交易所	equity	solo		usCME
+ICE	洲际交易所	equity	prefix		usICE
+SPGI	标普全球	equity	solo		usSPGI
+MCO	穆迪	equity	solo		usMCO
+CBOE	芝加哥期权交易所	equity	prefix		usCBOE
+IBKR	盈透证券	equity	solo		usIBKR
+NDAQ	纳斯达克公司	equity	solo		usNDAQ
+USB	美国合众银行	equity	solo		usUSB
+PNC	PNC金融	equity	solo		usPNC
+BX	黑石	equity	prefix		usBX
+KKR	Kkr & Co.	equity	solo		usKKR
+APO	阿波罗全球管理	equity	solo		usAPO
+CB	安达保险	equity	prefix		usCB
+PGR	前进保险	equity	solo		usPGR
+TRV	旅行者财产险集团	equity	solo		usTRV
+MET	大都会人寿	equity	prefix		usMET
+AIG	美国国际集团	equity	solo		usAIG
+AON	怡安保险	equity	solo		usAON
+WMT	沃尔玛	equity	word		usWMT
+COST	好市多	equity	prefix		usCOST
+TGT	塔吉特	equity	prefix		usTGT
+HD	家得宝	equity	prefix		usHD
+LOW	劳氏	equity	prefix		usLOW
+NKE	耐克	equity	solo		usNKE
+LULU	露露乐蒙	equity	word		usLULU
+SBUX	星巴克	equity	word		usSBUX
+MCD	麦当劳	equity	word		usMCD
+CMG	奇波雷墨西哥烧烤	equity	solo		usCMG
+KO	可口可乐	equity	prefix		usKO
+PEP	百事可乐	equity	word		usPEP
+MNST	怪物饮料	equity	solo		usMNST
+KDP	胡椒博士集团	equity	solo		usKDP
+MDLZ	亿滋	equity	solo		usMDLZ
+KHC	卡夫亨氏	equity	solo		usKHC
+GIS	通用磨坊	equity	prefix		usGIS
+PG	宝洁	equity	prefix		usPG
+CL	高露洁	equity	prefix		usCL
+KMB	金佰利	equity	solo		usKMB
+EL	雅诗兰黛	equity	prefix		usEL
+PM	菲利普莫里斯	equity	prefix		usPM
+MO	奥驰亚	equity	prefix		usMO
+BUD	百威英博	equity	solo		usBUD
+DEO	帝亚吉欧	equity	prefix		usDEO
+UL	联合利华(英国)	equity	prefix		usUL
+ROST	罗斯百货	equity	solo		usROST
+TJX	TJX公司	equity	solo		usTJX
+BKNG	Booking Holdings Inc. Common Stock	equity	prefix		usBKNG
+EXPE	亿客行	equity	solo		usEXPE
+MAR	万豪酒店	equity	solo		usMAR
+HLT	希尔顿酒店	equity	solo		usHLT
+RCL	皇家加勒比邮轮	equity	solo		usRCL
+CCL	嘉年华邮轮	equity	solo		usCCL
+DAL	达美航空	equity	solo		usDAL
+UAL	联合大陆航空	equity	solo		usUAL
+AAL	美国航空	equity	solo		usAAL
+LUV	西南航空	equity	solo		usLUV
+UPS	联合包裹	equity	solo		usUPS
+FDX	联邦快递	equity	solo		usFDX
+UNP	联合太平洋	equity	solo		usUNP
+CSX	CSX运输	equity	solo		usCSX
+NSC	诺福克南方	equity	solo		usNSC
+LLY	礼来	equity	word		usLLY
+NVO	诺和诺德	equity	word	诺和诺德	usNVO
+JNJ	强生	equity	word		usJNJ
+UNH	联合健康	equity	word		usUNH
+ABBV	艾伯维公司	equity	word		usABBV
+MRK	默沙东	equity	solo		usMRK
+PFE	辉瑞	equity	word		usPFE
+TMO	赛默飞世尔	equity	solo		usTMO
+ABT	雅培	equity	solo		usABT
+AMGN	安进	equity	solo		usAMGN
+GILD	吉利德科学	equity	word		usGILD
+BMY	施贵宝	equity	solo		usBMY
+AZN	阿斯利康	equity	solo		usAZN
+NVS	诺华制药	equity	word		usNVS
+SNY	赛诺菲安万特	equity	solo		usSNY
+ISRG	直觉外科公司	equity	solo		usISRG
+MDT	美敦力	equity	solo		usMDT
+REGN	再生元制药公司	equity	solo		usREGN
+VRTX	福泰制药	equity	solo		usVRTX
+MRNA	莫德纳	equity	word		usMRNA
+BNTX	Biontech Se	equity	solo		usBNTX
+CVS	西维斯健康	equity	solo		usCVS
+CI	信诺	equity	prefix		usCI
+HUM	哈门那	equity	prefix		usHUM
+DHR	丹纳赫	equity	solo		usDHR
+SYK	史赛克	equity	solo		usSYK
+BSX	波士顿科学	equity	solo		usBSX
+ZTS	硕腾	equity	solo		usZTS
+HCA	HCA医疗	equity	solo		usHCA
+BDX	碧迪医疗	equity	solo		usBDX
+GSK	葛兰素史克	equity	solo		usGSK
+BIIB	渤健公司	equity	solo		usBIIB
+GE	GE航天航空	equity	prefix		usGE
+GEV	GE Vernova	equity	solo		usGEV
+CAT	卡特彼勒	equity	prefix		usCAT
+DE	迪尔股份	equity	prefix		usDE
+HON	霍尼韦尔	equity	prefix		usHON
+ETN	伊顿	equity	solo		usETN
+EMR	艾默生电气	equity	solo		usEMR
+MMM	3M Company	equity	solo		usMMM
+ITW	伊利诺伊机械	equity	solo		usITW
+PH	派克汉尼汾	equity	prefix		usPH
+TT	特灵科技	equity	prefix		usTT
+CMI	康明斯	equity	solo		usCMI
+PCAR	帕卡	equity	prefix		usPCAR
+PWR	广达服务	equity	solo		usPWR
+WM	美国废物管理	equity	prefix		usWM
+RSG	共和废品处理	equity	solo		usRSG
+BA	波音	equity	prefix		usBA
+RTX	雷神技术	equity	prefix		usRTX
+LMT	洛克希德马丁	equity	prefix		usLMT
+NOC	诺斯罗普格鲁曼	equity	solo		usNOC
+GD	通用动力	equity	prefix		usGD
+LHX	L3哈里斯技术公司	equity	prefix		usLHX
+HWM	Howmet Aerospace	equity	solo		usHWM
+TDG	Transdigm Group Incorporated	equity	solo		usTDG
+AXON	Axon Enterprise	equity	solo		usAXON
+WAB	美国西屋制动	equity	solo		usWAB
+CARR	开利全球	equity	prefix		usCARR
+OTIS	奥的斯	equity	solo		usOTIS
+JCI	江森自控	equity	prefix		usJCI
+XOM	埃克森美孚	equity	word		usXOM
+CVX	雪佛龙	equity	word		usCVX
+COP	康菲石油	equity	solo		usCOP
+OXY	西方石油	equity	solo		usOXY
+EOG	EOG能源	equity	solo		usEOG
+SLB	斯伦贝谢	equity	solo		usSLB
+BKR	贝克休斯	equity	solo		usBKR
+HAL	哈里伯顿	equity	solo		usHAL
+MPC	马拉松石油	equity	solo		usMPC
+PSX	Phillips 66	equity	solo		usPSX
+VLO	瓦莱罗能源	equity	solo		usVLO
+BP	英国石油	equity	prefix		usBP
+SHEL	壳牌	equity	solo		usSHEL
+TTE	道达尔	equity	solo		usTTE
+PBR	巴西石油公司	equity	solo		usPBR
+LNG	Cheniere Energy	equity	solo		usLNG
+ENB	恩桥	equity	solo		usENB
+KMI	金德尔摩根	equity	solo		usKMI
+WMB	威廉姆斯	equity	solo		usWMB
+NEE	新纪元能源	equity	solo		usNEE
+DUK	杜克能源	equity	solo		usDUK
+SO	美国南方公司	equity	prefix		usSO
+AEP	美国电力	equity	solo		usAEP
+VST	瑞致达	equity	solo		usVST
+CEG	星座能源	equity	solo		usCEG
+OKLO	Oklo	equity	prefix		usOKLO
+SMR	Nuscale Power Corporation	equity	solo		usSMR
+CCJ	卡梅科	equity	prefix		usCCJ
+FSLR	第一太阳能	equity	solo		usFSLR
+ENPH	Enphase Energy	equity	solo		usENPH
+BE	Bloom Energy	equity	prefix		usBE
+FCX	麦克莫兰铜金	equity	solo		usFCX
+NEM	纽曼矿业	equity	solo		usNEM
+RIO	力拓	equity	solo		usRIO
+BHP	必和必拓	equity	solo		usBHP
+VALE	淡水河谷	equity	solo		usVALE
+SCCO	南方铜业	equity	solo		usSCCO
+NUE	纽柯钢铁	equity	solo		usNUE
+STLD	Steel Dynamics	equity	solo		usSTLD
+AA	美国铝业公司	equity	prefix		usAA
+ALB	雅保	equity	solo		usALB
+LIN	林德	equity	solo		usLIN
+APD	空气产品	equity	solo		usAPD
+SHW	宣伟公司	equity	solo		usSHW
+DOW	陶氏化学	equity	prefix		usDOW
+DD	杜邦	equity	prefix		usDD
+PLD	安博	equity	solo		usPLD
+AMT	美国电塔	equity	solo		usAMT
+O	Realty Income Corporation	equity	prefix		usO
+WELL	Welltower	equity	prefix		usWELL
+SPG	西蒙地产	equity	prefix		usSPG
+PSA	公共存储公司	equity	solo		usPSA
+VZ	威瑞森通信	equity	prefix		usVZ
+T	美国电话电报	equity	prefix		usT
+TMUS	T-Mobile Us	equity	solo		usTMUS
+CMCSA	康卡斯特	equity	solo		usCMCSA
+TM	丰田汽车	equity	prefix		usTM
+HMC	本田汽车	equity	solo		usHMC
+SONY	索尼	equity	prefix		usSONY
+NTDOY	任天堂	equity	solo		usNTDOY
+FOXA	福克斯公司-A	equity	prefix		usFOXA
+PSKY	Paramount Skydance	equity	solo		usPSKY
+LYB	利安德巴塞尔	equity	solo		usLYB
+PCG	太平洋煤气电力	equity	solo		usPCG
+XEL	埃克西尔能源	equity	solo		usXEL
+QQQ	纳指100ETF-Invesco	etfUS	word	纳指100美股ETF	usQQQ
+QQQM	纳斯达克100指数ETF-Invesco	etfUS	word		usQQQM
+TQQQ	3倍做多纳斯达克100ETF-ProShares	etfUS	word		usTQQQ
+SQQQ	3倍做空纳斯达克100ETF-ProShares	etfUS	word		usSQQQ
+QLD	2倍做多纳斯达克100 ETF	etfUS	solo		usQLD
+QID	2倍做空纳斯达克100 ETF	etfUS	solo		usQID
+PSQ	做空纳斯达克100 ETF	etfUS	solo		usPSQ
+SPY	标普500指数ETF-SPDR	etfUS	solo	标普500美股ETF	usSPY
+VOO	标普500 ETF-Vanguard	etfUS	word		usVOO
+IVV	标普500 ETF-iShares	etfUS	word		usIVV
+VTI	美国全股市ETF-Vanguard	etfUS	word		usVTI
+SPYM	标普500组合型ETF-SPDR	etfUS	solo		usSPYM
+RSP	标普500等权重ETF-Invesco	etfUS	solo		usRSP
+UPRO	3倍做多标普500 ETF	etfUS	word		usUPRO
+SPXU	3倍做空标普500 ETF	etfUS	word		usSPXU
+SSO	2倍做多标普500 ETF	etfUS	solo		usSSO
+SDS	2倍做空标普500 ETF	etfUS	prefix		usSDS
+SH	做空标普500 ETF-ProShares	etfUS	prefix		usSH
+SPXL	3倍做多标普500 ETF-Direxion	etfUS	word		usSPXL
+SPXS	3倍做空标普500 ETF-Direxion	etfUS	word		usSPXS
+SPYG	标普500成长股ETF-SPDR	etfUS	solo		usSPYG
+SPYV	标普500价值股ETF-SPDR	etfUS	solo		usSPYV
+DIA	道琼斯ETF-SPDR	etfUS	solo		usDIA
+UDOW	3倍做多道指平均ETF	etfUS	solo		usUDOW
+SDOW	3倍做空道琼斯指数ETF-ProShares	etfUS	solo		usSDOW
+IWM	罗素2000ETF-iShares	etfUS	word		usIWM
+TNA	3倍做多罗素2000ETF-Direxion	etfUS	prefix		usTNA
+TZA	3倍做空美国小盘股ETF-Direxion	etfUS	solo		usTZA
+IJH	标普中型股400 ETF-iShares	etfUS	solo		usIJH
+IJR	标普小型股600 ETF-iShares	etfUS	prefix		usIJR
+VT	全球股市ETF	etfUS	prefix		usVT
+VXUS	全部国际ETF-Vanguard	etfUS	solo		usVXUS
+VEA	新华富时发达市场ETF-Vanguard	etfUS	solo		usVEA
+VWO	新华富时新兴市场ETF-Vanguard	etfUS	solo		usVWO
+VGT	领航信息技术ETF	etfUS	word		usVGT
+VUG	成长股ETF-Vanguard	etfUS	solo		usVUG
+VTV	价值股ETF-Vanguard	etfUS	solo		usVTV
+VIG	股利增长ETF-Vanguard	etfUS	solo		usVIG
+DVY	股息ETF-iShares	etfUS	solo		usDVY
+SCHD	红利股ETF-Schwab	etfUS	word		usSCHD
+SCHG	嘉信美国大盘股成长型ETF	etfUS	solo		usSCHG
+SCHB	嘉信美国整体市场ETF	etfUS	solo		usSCHB
+JEPI	股票溢价收益ETF-JPMorgan	etfUS	word		usJEPI
+JEPQ	纳斯达克股票溢价收益ETF-JPMorgan	etfUS	word		usJEPQ
+DIVO	红利ETF-Amplify	etfUS	solo		usDIVO
+QYLD	纳斯达克100备兑看涨ETF-Global X	etfUS	solo		usQYLD
+XYLD	标普500备兑ETF-Global X	etfUS	solo		usXYLD
+NOBL	标普500股利贵族ETF-ProShares	etfUS	solo		usNOBL
+MOAT	晨星宽护城河ETF-VanEck	etfUS	solo		usMOAT
+XLK	科技行业精选ETF-SPDR	etfUS	word		usXLK
+XLF	金融行业ETF-SPDR	etfUS	word		usXLF
+XLE	能源精选ETF-SPDR	etfUS	word		usXLE
+XLV	医疗保健精选行业ETF-SPDR	etfUS	word		usXLV
+XLY	非必需消费品ETF-SPDR	etfUS	solo		usXLY
+XLP	必需消费品ETF-SPDR	etfUS	solo		usXLP
+XLI	工业ETF-SPDR	etfUS	solo		usXLI
+XLB	基础材料ETF-SPDR	etfUS	solo		usXLB
+XLC	通讯服务精选行业ETF-SPDR	etfUS	solo		usXLC
+XLU	公共事业ETF	etfUS	solo		usXLU
+XLRE	房地产ETF-SPDR	etfUS	solo		usXLRE
+XBI	标普生物科技ETF-SPDR	etfUS	word		usXBI
+IBB	纳斯达克生物技术ETF	etfUS	solo		usIBB
+XRT	标普零售行业ETF	etfUS	prefix		usXRT
+ITA	美国航空航天与国防ETF-iShares	etfUS	prefix		usITA
+SMH	半导体指数ETF-VanEck	etfUS	word		usSMH
+SOXX	费城半导体ETF-iShares	etfUS	word		usSOXX
+SOXL	3倍做多半导体ETF-Direxion	etfUS	word		usSOXL
+SOXS	3倍做空半导体ETF-Direxion	etfUS	word		usSOXS
+FNGU	3倍做多NYSE FANG+指数ETN-MicroSectors	etn	solo		usFNGU
+FNGD	3倍做空纽交所FANG+ETF	etfUS	solo		usFNGD
+TECL	3倍做多科技ETF-Direxion	etfUS	solo		usTECL
+TECS	3倍做空科技ETF-Direxion	etfUS	solo		usTECS
+ARKK	创新主动ETF-ARK	etfUS	word		usARKK
+ARKG	生物基因革新主动ETF-ARK	etfUS	solo		usARKG
+ARKQ	自主科技与机器人主动ETF-ARK	etfUS	solo		usARKQ
+ARKW	下一代互联网主动ETF-ARK	etfUS	solo		usARKW
+ARKX	国防ETF-ARK	etfUS	solo		usARKX
+KWEB	中国海外互联网ETF-KraneShares	etfUS	word		usKWEB
+CQQQ	中国科技ETF - Invesco	etfUS	word		usCQQQ
+FXI	中国大盘股ETF-iShares	etfUS	word		usFXI
+MCHI	中国ETF-iShares	etfUS	word		usMCHI
+YINN	3倍做多富时中国ETF-Direxion	etfUS	word		usYINN
+YANG	3倍做空富时中国50ETF-Direxion	etfUS	word		usYANG
+ASHR	沪深300 ETF-Xtrackers	etfUS	word		usASHR
+CHAU	2倍做多沪深300ETF-Direxion	etfUS	solo		usCHAU
+KBA	博时MSCI中国A股50互联互通ETF-KraneShares	etfUS	solo		usKBA
+EEM	新兴市场ETF-MSCI	etfUS	solo		usEEM
+EFA	欧澳远东ETF-MSCI	etfUS	solo		usEFA
+EWJ	日本ETF-MSCI	etfUS	solo		usEWJ
+EWZ	巴西ETF-iShares	etfUS	solo		usEWZ
+EWT	台湾ETF-iShares	etfUS	solo		usEWT
+EWY	韩国ETF-iShares	etfUS	solo		usEWY
+INDA	印度ETF-iShares	etfUS	word		usINDA
+EWH	香港ETF-MSCI	etfUS	solo		usEWH
+FEZ	欧洲斯托克50 ETF-SPDR	etfUS	solo		usFEZ
+VGK	新华富时欧洲发展ETF	etfUS	solo		usVGK
+ICLN	环球清洁能源ETF-iShares	etfUS	solo		usICLN
+TAN	全球太阳能ETF-Invesco	etfUS	prefix		usTAN
+LIT	锂电池ETF-Global X	etfUS	prefix		usLIT
+URA	铀ETF-Global X	etfUS	solo		usURA
+URNM	铀矿开采商ETF-Sprott	etfUS	solo		usURNM
+COPX	铜矿ETF-Global X	etfUS	solo		usCOPX
+PAVE	美国基础设施建设ETF-Global X	etfUS	solo		usPAVE
+BOTZ	机器人与人工智能ETF-Global X	etfUS	prefix		usBOTZ
+ROBO	全球机器人与自动化ETF-ROBO Global	etfUS	prefix		usROBO
+AIQ	人工智能与科技ETF-Global X	etfUS	solo		usAIQ
+IGV	北美科技软件ETF-iShares	etfUS	solo		usIGV
+SKYY	ISE云计算ETF-First Trust	etfUS	prefix		usSKYY
+CIBR	第一纳斯达克网络安全ETF	etfUS	solo		usCIBR
+HACK	网络安全ETF-ETFMG	etfUS	prefix		usHACK
+JETS	航空ETF-U.S. Global	etfUS	prefix		usJETS
+ITB	房屋建筑ETF-iShares	etfUS	prefix		usITB
+IYR	美国房地产ETF	etfUS	solo		usIYR
+VNQ	美国不动产ETF	etfUS	solo		usVNQ
+KRE	区域银行ETF-SPDR	etfUS	prefix		usKRE
+KIE	标普保险行业ETF	etfUS	solo		usKIE
+IYT	道琼斯交通平均ETF	etfUS	solo		usIYT
+MDY	标普中型股400 ETF-SPDR	etfUS	solo		usMDY
+BITO	比特币策略ETF-ProShares	etfUS	prefix		usBITO
+IBIT	比特币ETF-iShares	etfUS	word		usIBIT
+FBTC	比特币ETF-Fidelity	etfUS	word		usFBTC
+GBTC	灰度比特币ETF	etfUS	word		usGBTC
+ETHA	以太坊现货ETF-iShares	etfUS	word		usETHA
+ETHE	质押以太坊ETF-Grayscale	etfUS	solo		usETHE
+GLD	黄金ETF-SPDR	etfUS	word		usGLD
+GLDM	迷你黄金信托ETF-SPDR	etfUS	solo		usGLDM
+IAU	黄金信托ETF-iShares	etfUS	word		usIAU
+SLV	白银ETF-iShares	etfUS	word		usSLV
+SIVR	实物白银ETF-abrdn	etfUS	solo		usSIVR
+GDX	金矿开采商ETF-VanEck	etfUS	word		usGDX
+GDXJ	小型黄金矿业ETF-VanEck	etfUS	word		usGDXJ
+NUGT	2倍做多金矿ETF-Direxion	etfUS	solo		usNUGT
+DUST	2倍做空黄金矿业ETF-Direxion	etfUS	solo		usDUST
+USO	美国原油ETF	etfUS	word		usUSO
+BNO	美国布伦特原油ETF	etfUS	solo		usBNO
+UNG	美国即月天然气ETF	etfUS	solo		usUNG
+UCO	2倍做多原油ETF-ProShares	etfUS	solo		usUCO
+SCO	2倍做空彭博原油ETF-ProShares	etfUS	solo		usSCO
+DBC	商品ETF-Xtrackers	etfUS	solo		usDBC
+DBA	多元化农业ETF	etfUS	solo		usDBA
+PDBC	多元化商品优选收益ETF-Invesco	etfUS	solo		usPDBC
+UUP	美元ETF-Invesco	etfUS	word		usUUP
+UDN	做空美元ETF	etfUS	solo		usUDN
+TLT	20年期以上美国国债ETF-iShares	etfUS	word		usTLT
+IEF	美国7-10年期国债ETF-iShares	etfUS	word		usIEF
+SHY	美国国债1-3年ETF-iShares	etfUS	prefix		usSHY
+BIL	美国国债1-3月ETF-SPDR	etfUS	prefix		usBIL
+SGOV	0-3月国债ETF-iShares	etfUS	word		usSGOV
+SHV	美国短期国债ETF-iShares	etfUS	solo		usSHV
+VGLT	领航长期政府债券ETF	etfUS	solo		usVGLT
+TMF	3倍做多20年增强国债ETF-Direxion	etfUS	word		usTMF
+TMV	3倍做空债券20+国债ETF-Direxion	etfUS	solo		usTMV
+TBT	2倍做空20年以上美国国债ETF-ProShares	etfUS	solo		usTBT
+HYG	iBoxx高收益公司债ETF-iShares	etfUS	word		usHYG
+LQD	iBoxx投资级公司债ETF-iShares	etfUS	word		usLQD
+BND	美国全债市ETF-Vanguard	etfUS	solo		usBND
+AGG	美国全债市ETF-iShares	etfUS	solo		usAGG
+VCIT	美国中期公司债ETF-Vanguard	etfUS	solo		usVCIT
+TIP	通胀债券ETF-iShares	etfUS	prefix		usTIP
+MUB	美国市政债ETF-iShares	etfUS	solo		usMUB
+EMB	新兴市场美元债ETF-iShares	etfUS	solo		usEMB
+UVXY	1.5倍做多VIX短期期货ETF-ProShares	etfUS	word		usUVXY
+VXX	短期VIX期货ETN-iPath	etn	word		usVXX
+SVXY	做空VIX短期期货ETF	etfUS	solo		usSVXY
+VIXY	短期期货波动ETF-ProShares	etfUS	solo		usVIXY
+NVDL	2倍做多英伟达ETF-GraniteShares	etfUS	word		usNVDL
+NVDX	2倍做多英伟达ETF-T-REX	etfUS	word		usNVDX
+NVDU	2倍做多英伟达ETF-Direxion	etfUS	solo		usNVDU
+NVDS	1.5倍做空英伟达ETF	etfUS	solo		usNVDS
+TSLL	2倍做多特斯拉ETF-Direxion	etfUS	word		usTSLL
+TSLQ	2倍做空特斯拉ETF-Tradr	etfUS	word		usTSLQ
+TSLS	做空特斯拉ETF-Direxion	etfUS	solo		usTSLS
+MSTU	2倍做多微策略ETF-T-REX	etfUS	word		usMSTU
+MSTX	2倍做多微策略ETF-Defiance	etfUS	word		usMSTX
+PLTU	2倍做多Palantir ETF-Direxion	etfUS	solo		usPLTU
+CONL	2倍做多Coinbase ETF-GraniteShares	etfUS	solo		usCONL
+AAPU	2倍做多苹果ETF-Direxion	etfUS	solo		usAAPU
+AMZU	2倍做多亚马逊ETF-Direxion	etfUS	solo		usAMZU
+GGLL	2倍做多谷歌ETF-Direxion	etfUS	solo		usGGLL
+GOOX	2倍做多谷歌ETF-T-REX	etfUS	solo		usGOOX
+AMDL	2倍做多AMD ETF-GraniteShares	etfUS	solo		usAMDL
+TSLY	特斯拉期权收益ETF-YieldMax	etfUS	solo		usTSLY
+NVDY	英伟达期权收益策略ETF	etfUS	solo		usNVDY
+MSTY	微策略期权收益ETF-YieldMax	etfUS	solo		usMSTY
+CONY	Coinbase期权收益ETF-YieldMax	etfUS	prefix		usCONY
+YMAX	全域期权收益基金中基金ETF-YieldMax	etfUS	solo		usYMAX

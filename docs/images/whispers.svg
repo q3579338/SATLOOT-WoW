@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="528" viewBox="0 0 1080 528" role="img" aria-labelledby="title"><title id="title">谁能查，谁会收到私聊</title><g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1080" height="528" rx="20" fill="#111d29" stroke="none" stroke-width="1"/>
+<rect x="32" y="27" width="48" height="42" rx="9" fill="#135c57" stroke="none" stroke-width="1"/>
+<text x="56" y="56" font-size="23" font-weight="700" fill="#71ead3" text-anchor="middle">04</text>
+<text x="100" y="57" font-size="27" font-weight="650" fill="#f2f7fb" text-anchor="start">谁能查，谁会收到私聊</text>
+<text x="1044" y="55" font-size="17" font-weight="500" fill="#abc2d1" text-anchor="end">设置示意   /   /wst chat</text>
+<path d="M32 91H1048" fill="none" stroke="#3d5365" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="115" width="494" height="268" rx="10" fill="#1a2b3c" stroke="#3d5365" stroke-width="1"/>
+<rect x="540" y="115" width="508" height="268" rx="10" fill="#1a2b3c" stroke="#135c57" stroke-width="2"/>
+<text x="56" y="155" font-size="23" font-weight="650" fill="#71ead3" text-anchor="start">个人标记</text>
+<text x="499" y="154" font-size="18" font-weight="500" fill="#abc2d1" text-anchor="end">仅自己可见</text>
+<text x="564" y="155" font-size="23" font-weight="650" fill="#ffd691" text-anchor="start">只私聊提问者</text>
+<text x="1023" y="154" font-size="18" font-weight="500" fill="#ffd691" text-anchor="end">新装默认全关</text>
+<path d="M54 173H504" fill="none" stroke="#3d5365" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M562 173H1025" fill="none" stroke="#3d5365" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56" y="204" font-size="20" font-weight="500" fill="#f2f7fb" text-anchor="start">公会标记</text>
+<text x="500" y="204" font-size="19" font-weight="500" fill="#71ead3" text-anchor="end">〔行情〕</text>
+<text x="564" y="204" font-size="20" font-weight="500" fill="#f2f7fb" text-anchor="start">公会提问转私聊</text>
+<rect x="866" y="180" width="155" height="36" rx="7" fill="#223445" stroke="none" stroke-width="1"/>
+<text x="943.5" y="205" font-size="17" font-weight="600" fill="#abc2d1" text-anchor="middle">可独立开关</text>
+<path d="M54 223H504" fill="none" stroke="#3d5365" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M562 223H1025" fill="none" stroke="#3d5365" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56" y="254" font-size="20" font-weight="500" fill="#f2f7fb" text-anchor="start">小队与团队标记</text>
+<text x="500" y="254" font-size="19" font-weight="500" fill="#71ead3" text-anchor="end">〔行情〕</text>
+<text x="564" y="254" font-size="20" font-weight="500" fill="#f2f7fb" text-anchor="start">小队提问转私聊</text>
+<rect x="866" y="230" width="155" height="36" rx="7" fill="#223445" stroke="none" stroke-width="1"/>
+<text x="943.5" y="255" font-size="17" font-weight="600" fill="#abc2d1" text-anchor="middle">可独立开关</text>
+<path d="M54 273H504" fill="none" stroke="#3d5365" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M562 273H1025" fill="none" stroke="#3d5365" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56" y="304" font-size="20" font-weight="500" fill="#f2f7fb" text-anchor="start">私聊标记</text>
+<text x="500" y="304" font-size="19" font-weight="500" fill="#71ead3" text-anchor="end">〔行情〕</text>
+<text x="564" y="304" font-size="20" font-weight="500" fill="#f2f7fb" text-anchor="start">团队提问转私聊</text>
+<rect x="866" y="280" width="155" height="36" rx="7" fill="#223445" stroke="none" stroke-width="1"/>
+<text x="943.5" y="305" font-size="17" font-weight="600" fill="#abc2d1" text-anchor="middle">可独立开关</text>
+<path d="M54 323H504" fill="none" stroke="#3d5365" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M562 323H1025" fill="none" stroke="#3d5365" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56" y="354" font-size="20" font-weight="500" fill="#f2f7fb" text-anchor="start">世界等编号频道标记</text>
+<text x="500" y="354" font-size="19" font-weight="500" fill="#71ead3" text-anchor="end">〔行情〕</text>
+<text x="564" y="354" font-size="20" font-weight="500" fill="#f2f7fb" text-anchor="start">直接密我查价</text>
+<rect x="866" y="330" width="155" height="36" rx="7" fill="#135c57" stroke="none" stroke-width="1"/>
+<text x="943.5" y="355" font-size="17" font-weight="600" fill="#71ead3" text-anchor="middle">单独开启</text>
+<text x="40" y="429" font-size="20" font-weight="600" fill="#abc2d1" text-anchor="start">对方密语</text>
+<rect x="166" y="403" width="128" height="36" rx="7" fill="#135c57" stroke="none" stroke-width="1"/>
+<text x="230" y="428" font-size="18" font-weight="600" fill="#71ead3" text-anchor="middle">帮助</text>
+<text x="310" y="429" font-size="19" font-weight="400" fill="#f2f7fb" text-anchor="start">查看用法</text>
+<rect x="469" y="403" width="111" height="36" rx="7" fill="#223445" stroke="none" stroke-width="1"/>
+<text x="524.5" y="428" font-size="18" font-weight="600" fill="#ffb19f" text-anchor="middle">关闭</text>
+<text x="594" y="429" font-size="19" font-weight="400" fill="#f2f7fb" text-anchor="start">全部停用</text>
+<rect x="780" y="403" width="111" height="36" rx="7" fill="#223445" stroke="none" stroke-width="1"/>
+<text x="835.5" y="428" font-size="18" font-weight="600" fill="#71ead3" text-anchor="middle">开启</text>
+<text x="906" y="429" font-size="19" font-weight="400" fill="#f2f7fb" text-anchor="start">恢复</text>
+<text x="40" y="489" font-size="20" font-weight="400" fill="#abc2d1" text-anchor="start">只有开启「直接密我查价」才会回复帮助。公会、小队、团队里不发报价。</text>
+</g></svg>

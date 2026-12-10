@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: SATLOOT Markets
+## Title-zhCN: SATLOOT 股票播报
+## Title-zhTW: SATLOOT 股票報價
+## Notes: Private watchlist, opt-in whisper replies and an Azeroth trading simulator. /wst lang
+## Notes-zhTW: 自選行情、私訊報價和艾澤拉斯交易所模擬盤。輸入 /wst lang 選擇語言。
+## Notes-zhCN: 自选行情、只私聊提问者和艾泽拉斯交易所模拟盘。输入 /wst 打开，/wst chat 设置回复。
+## IconTexture: Interface\AddOns\WoWStockVoice\Exchange.tga
+## Version: 1.10.2
+## SavedVariables: WoWStockVoiceSettings
+
+Symbols.lua
+QuoteCache.lua
+QuoteSlots.lua
+WoWStockVoice.lua

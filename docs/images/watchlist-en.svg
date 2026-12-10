@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="508" viewBox="0 0 1080 508" role="img" aria-labelledby="title"><title id="title">Find a ticker and watch it</title><g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1080" height="508" rx="20" fill="#111d29" stroke="none" stroke-width="1"/>
+<rect x="32" y="27" width="48" height="42" rx="9" fill="#135c57" stroke="none" stroke-width="1"/>
+<text x="56" y="56" font-size="23" font-weight="700" fill="#71ead3" text-anchor="middle">03</text>
+<text x="100" y="57" font-size="27" font-weight="650" fill="#f2f7fb" text-anchor="start">Find a ticker and watch it</text>
+<text x="1044" y="55" font-size="17" font-weight="500" fill="#abc2d1" text-anchor="end">In-game illustration   /   /wst</text>
+<path d="M32 91H1048" fill="none" stroke="#3d5365" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="115" width="1016" height="268" rx="10" fill="#1a2b3c" stroke="#3d5365" stroke-width="1"/>
+<text x="56" y="153" font-size="22" font-weight="700" fill="#71ead3" text-anchor="start">SATLOOT</text>
+<text x="1024" y="151" font-size="18" font-weight="500" fill="#abc2d1" text-anchor="end">Restore orb   ·   Pin window   ·   Lock orb   ·   Close</text>
+<rect x="50" y="171" width="483" height="44" rx="5" fill="#135c57" stroke="none" stroke-width="1"/>
+<rect x="50" y="211" width="483" height="4" rx="1" fill="#71ead3" stroke="none" stroke-width="1"/>
+<text x="291" y="200" font-size="22" font-weight="600" fill="#71ead3" text-anchor="middle">Real markets</text>
+<rect x="543" y="171" width="487" height="44" rx="5" fill="#223445" stroke="none" stroke-width="1"/>
+<text x="786" y="200" font-size="21" font-weight="500" fill="#f2f7fb" text-anchor="middle">Azeroth Exchange</text>
+<rect x="50" y="232" width="300" height="42" rx="5" fill="#111d29" stroke="#3d5365" stroke-width="1"/>
+<text x="69" y="260" font-size="22" font-weight="500" fill="#f2f7fb" text-anchor="start" font-family="Cascadia Mono, Consolas, monospace">300750</text>
+<circle cx="323" cy="253" r="15" fill="#71ead3"/>
+<text x="323" y="259" font-size="18" font-weight="700" fill="#111d29" text-anchor="middle">1</text>
+<rect x="361" y="232" width="123" height="42" rx="5" fill="#135c57" stroke="none" stroke-width="1"/>
+<text x="376" y="260" font-size="20" font-weight="600" fill="#71ead3" text-anchor="start">Find</text>
+<circle cx="460" cy="253" r="15" fill="#71ead3"/>
+<text x="460" y="259" font-size="18" font-weight="700" fill="#111d29" text-anchor="middle">2</text>
+<rect x="494" y="232" width="173" height="42" rx="5" fill="#223445" stroke="none" stroke-width="1"/>
+<text x="580.5" y="260" font-size="19" font-weight="500" fill="#f2f7fb" text-anchor="middle">Watchlist</text>
+<rect x="677" y="232" width="173" height="42" rx="5" fill="#223445" stroke="none" stroke-width="1"/>
+<text x="763.5" y="260" font-size="19" font-weight="500" fill="#f2f7fb" text-anchor="middle">Whispers</text>
+<rect x="860" y="232" width="170" height="42" rx="5" fill="#223445" stroke="none" stroke-width="1"/>
+<text x="945" y="260" font-size="19" font-weight="500" fill="#f2f7fb" text-anchor="middle">Commands</text>
+<path d="M50 292H1030" fill="none" stroke="#3d5365" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="65" y="339" font-size="24" font-weight="600" fill="#f2f7fb" text-anchor="start">宁德时代</text>
+<text x="240" y="338" font-size="21" font-weight="400" fill="#abc2d1" text-anchor="start" font-family="Cascadia Mono, Consolas, monospace">SZ300750</text>
+<text x="468" y="337" font-size="20" font-weight="400" fill="#ffd691" text-anchor="start">No quote yet</text>
+<text x="711" y="338" font-size="23" font-weight="400" fill="#abc2d1" text-anchor="start">—</text>
+<rect x="834" y="305" width="196" height="49" rx="6" fill="#135c57" stroke="#71ead3" stroke-width="1.5"/>
+<text x="858" y="337" font-size="21" font-weight="600" fill="#71ead3" text-anchor="start">Watch</text>
+<circle cx="1002" cy="329" r="15" fill="#71ead3"/>
+<text x="1002" y="335" font-size="18" font-weight="700" fill="#111d29" text-anchor="middle">3</text>
+<circle cx="57" cy="426" r="15" fill="#71ead3"/>
+<text x="57" y="432" font-size="18" font-weight="700" fill="#111d29" text-anchor="middle">1</text>
+<text x="87" y="433" font-size="21" font-weight="600" fill="#f2f7fb" text-anchor="start">Type a code or name</text>
+<circle cx="400" cy="426" r="15" fill="#71ead3"/>
+<text x="400" y="432" font-size="18" font-weight="700" fill="#111d29" text-anchor="middle">2</text>
+<text x="430" y="433" font-size="21" font-weight="600" fill="#f2f7fb" text-anchor="start">Check the exchange</text>
+<circle cx="740" cy="426" r="15" fill="#71ead3"/>
+<text x="740" y="432" font-size="18" font-weight="700" fill="#111d29" text-anchor="middle">3</text>
+<text x="770" y="433" font-size="21" font-weight="600" fill="#f2f7fb" text-anchor="start">Open your watchlist</text>
+<text x="42" y="480" font-size="20" font-weight="400" fill="#abc2d1" text-anchor="start">Your list stays private. Sync the same symbols in the companion to see prices.</text>
+</g></svg>

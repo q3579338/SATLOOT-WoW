@@ -1,0 +1,344 @@
+本次仍使用原有缓存，下次启动游戏识别按需模块。	Cached quotes only. Restart WoW to load data modules.	Nur Cache. WoW für Datenmodule neu starten.	Cache seul. Relancez le jeu pour les modules.	Solo caché. Reinicia WoW para cargar los módulos.	Só cache. Reinicie o jogo para carregar os módulos.	Solo cache. Riavvia WoW per i moduli.	Только кэш. Перезапустите игру для загрузки модулей.	저장된 시세만 표시합니다. 모듈을 쓰려면 게임을 재시작하세요.
+[SATLOOT行情]	[SATLOOT]	[SATLOOT]	[SATLOOT]	[SATLOOT]	[SATLOOT]	[SATLOOT]	[SATLOOT]	[SATLOOT]
+暴风城商会	Stormwind Trade	Sturmwind Handel	Négoce de Hurlevent	Comercio de Ventormenta	Comércio de Ventobravo	Commercio di Roccavento	Торговля Штормграда	스톰윈드 상회
+奥格瑞玛重工	Orgrimmar Works	Orgrimmar Werke	Forges d’Orgrimmar	Forjas de Orgrimmar	Forjas de Orgrimmar	Fucine di Orgrimmar	Заводы Оргриммара	오그리마 중공업
+铁炉堡矿业	Ironforge Mining	Eisenschmiede Erz	Mines de Forgefer	Minas de Forjaz	Minas de Altaforja	Miniere di Forgiardente	Рудники Стальгорна	아이언포지 광업
+达纳苏斯林业	Darnassus Timber	Darnassus Holz	Bois de Darnassus	Madera de Darnassus	Madeira de Darnassus	Legname di Darnassus	Лес Дарнаса	다르나서스 임업
+幽暗城药业	Undercity Pharma	Unterstadt Pharma	Apothicaires	Farmacia de Entrañas	Botica da Cidade Baixa	Speziali di Sepulcra	Аптеки Подгорода	언더시티 제약
+雷霆崖牧业	Thunder Bluff Herds	Donnerfels Weiden	Élevage des Pitons	Ganado de Cima del Trueno	Gado do Penhasco	Mandrie di Picco del Tuono	Стада Громового Утёса	썬더 블러프 목축
+热砂财团	Steamwheedle	Dampfdruck	Gentepression	Bonvapor	Bondebico	Spargifumo	Хитрая Шестерёнка	스팀휘들
+黑水海运	Blackwater Lines	Schwarzmeer	Flotte des Flots noirs	Flota Aguasnegras	Frota Aguanegra	Flotta Acquanera	Флот Чёрной Воды	검은바다 해운
+肯瑞托	Kirin Tor	Kirin Tor	Kirin Tor	Kirin Tor	Kirin Tor	Kirin Tor	Kirin Tor	Kirin Tor
+银色黎明	Argent Dawn	Argentumdämmerung	Aube d’argent	Alba Argenta	Aurora Argêntea	Alba d’Argento	Серебряный Рассвет	은빛 여명회
+每日定价	Daily fix	Tageskurs	Cours du jour	Precio diario	Cotação diária	Prezzo del giorno	Курс дня	일일 기준가
+上期定价（停用）	Expired fix	Kurs abgelaufen	Cours expiré	Precio vencido	Cotação vencida	Prezzo scaduto	Курс устарел	이전 가격 만료
+收盘后报价	After close	Nach Schluss	Après clôture	Tras el cierre	Após o fechamento	Dopo la chiusura	После закрытия	마감 후
+行情	Quote	Kurs	Cours	Precio	Cotação	Prezzo	Курс	시세
+缓存价（%d分%02d秒前）	Cached (%dm %02ds ago)	Cache (%dm %02ds alt)	Cache (il y a %dm %02ds)	Caché (hace %dm %02ds)	Cache (há %dm %02ds)	Cache (%dm %02ds fa)	Кэш (%dм %02dс назад)	저장가 (%d분 %02d초 전)
+最近报价	Last quote	Letzter Kurs	Dernier cours	Último precio	Última cotação	Ultimo prezzo	Последний курс	최근 시세
+%.2f 点	%.2f pts	%.2f pts	%.2f pts	%.2f pts	%.2f pts	%.2f pts	%.2f pts	%.2f pts
+%.2f 美元/盎司	%.2f USD/oz	%.2f USD/oz	%.2f USD/oz	%.2f USD/oz	%.2f USD/oz	%.2f USD/oz	%.2f USD/oz	%.2f USD/oz
+%.2f 美元/桶	%.2f USD/bbl	%.2f USD/bbl	%.2f USD/bbl	%.2f USD/bbl	%.2f USD/bbl	%.2f USD/bbl	%.2f USD/bbl	%.2f USD/bbl
+%.3f 美元/百万英热单位	%.3f USD/MMBtu	%.3f USD/MMBtu	%.3f USD/MMBtu	%.3f USD/MMBtu	%.3f USD/MMBtu	%.3f USD/MMBtu	%.3f USD/MMBtu	%.3f USD/MMBtu
+%.2f 美元	%.2f USD	%.2f USD	%.2f USD	%.2f USD	%.2f USD	%.2f USD	%.2f USD	%.2f USD
+%.4f 模拟金	%.4f sim G	%.4f Sim-G	%.4f or fictif	%.4f oro sim.	%.4f ouro sim.	%.4f oro sim.	%.4f вирт. з.	%.4f 모의 골드
+年化 %.3f%%	APR %.3f%%	APR %.3f%%	APR %.3f%%	APR %.3f%%	APR %.3f%%	APR %.3f%%	APR %.3f%%	APR %.3f%%
+%.2f 元	%.2f CNY	%.2f CNY	%.2f CNY	%.2f CNY	%.2f CNY	%.2f CNY	%.2f CNY	%.2f CNY
+%.3f 元	%.3f CNY	%.3f CNY	%.3f CNY	%.3f CNY	%.3f CNY	%.3f CNY	%.3f CNY	%.3f CNY
+%+.1f 基点	%+.1f bp	%+.1f bp	%+.1f bp	%+.1f bp	%+.1f bp	%+.1f bp	%+.1f bp	%+.1f bp
+ · 本机补查	 · Local	 · Lokal	 · Local	 · Local	 · Local	 · Locale	 · Локально	 · 로컬
+[艾泽拉斯模拟] 	[Azeroth SIM] 	[Azeroth SIM] 	[Azeroth SIM] 	[Azeroth SIM] 	[Azeroth SIM] 	[Azeroth SIM] 	[Azeroth SIM] 	[Azeroth SIM] 
+，等待今日定价，旧价已停用。	 — Waiting for today’s fix. Old price disabled.	 — Neuer Kurs fehlt. Alter ungültig.	 — En attente du cours du jour.	 — A la espera del precio del día.	 — Aguardando o preço de hoje.	 — In attesa del prezzo di oggi.	 — Ждём новый курс. Старый недоступен.	 — 오늘의 가격 대기 중. 이전 가격 만료.
+[艾泽拉斯模拟] %s %s，%s %s，较上期 %+.2f%%（北京时间 %s）	[Azeroth SIM] %s %s · %s %s · %+.2f%% (UTC+8 %s)	[Azeroth SIM] %s %s · %s %s · %+.2f%% (UTC+8 %s)	[Azeroth SIM] %s %s · %s %s · %+.2f%% (UTC+8 %s)	[Azeroth SIM] %s %s · %s %s · %+.2f%% (UTC+8 %s)	[Azeroth SIM] %s %s · %s %s · %+.2f%% (UTC+8 %s)	[Azeroth SIM] %s %s · %s %s · %+.2f%% (UTC+8 %s)	[Azeroth SIM] %s %s · %s %s · %+.2f%% (UTC+8 %s)	[Azeroth SIM] %s %s · %s %s · %+.2f%% (UTC+8 %s)
+%s %s，%s %s，%s（北京时间 %s）%s	%s %s · %s %s · %s (UTC+8 %s)%s	%s %s · %s %s · %s (UTC+8 %s)%s	%s %s · %s %s · %s (UTC+8 %s)%s	%s %s · %s %s · %s (UTC+8 %s)%s	%s %s · %s %s · %s (UTC+8 %s)%s	%s %s · %s %s · %s (UTC+8 %s)%s	%s %s · %s %s · %s (UTC+8 %s)%s	%s %s · %s %s · %s (UTC+8 %s)%s
+|cff73dec1SATLOOT 行情 v	SATLOOT v	SATLOOT v	SATLOOT v	SATLOOT v	SATLOOT v	SATLOOT v	SATLOOT v	SATLOOT v
+插件已加载	Loaded	Geladen	Chargé	Cargado	Carregado	Caricato	Загружен	불러옴
+公会自动回复	Guild replies 	Gildenantworten 	Réponses guilde 	Respuesta de hermandad 	Respostas da guilda 	Risposte gilda 	Ответы гильдии 	길드 응답 
+ · 只私聊提问者	 · Whispers only	 · Nur flüstern	 · Chuchotements seuls	 · Solo susurros	 · Só sussurros	 · Solo sussurri	 · Только лично	 · 귓속말만
+|cffffd36a名录 %d|r  A股 %d · ETF %d · LOF %d · REITs %d	Catalog %d · CN %d · ETF %d · LOF %d · REITs %d	Katalog %d · CN %d · ETF %d · LOF %d · REITs %d	Catalogue %d · CN %d · ETF %d · LOF %d · REITs %d	Catálogo %d · CN %d · ETF %d · LOF %d · REITs %d	Catálogo %d · CN %d · ETF %d · LOF %d · REITs %d	Elenco %d · CN %d · ETF %d · LOF %d · REITs %d	Каталог %d · CN %d · ETF %d · LOF %d · REITs %d	목록 %d · CN %d · ETF %d · LOF %d · REITs %d
+可转债 %d · 指数 %d · 逆回购 %d · 其他基金 %d · 海外 %d (/wst us)	Bonds %d · Indices %d · Repo %d · Funds %d · Global %d (/wst us)	Anleihen %d · Indizes %d · Repo %d · Fonds %d · Welt %d (/wst us)	Oblig. %d · Indices %d · Repo %d · Fonds %d · Monde %d (/wst us)	Bonos %d · Índices %d · Repo %d · Fondos %d · Global %d (/wst us)	Títulos %d · Índices %d · Repo %d · Fundos %d · Global %d (/wst us)	Bond %d · Indici %d · Repo %d · Fondi %d · Mondo %d (/wst us)	Облигации %d · Индексы %d · РЕПО %d · Фонды %d · Мир %d (/wst us)	채권 %d · 지수 %d · RP %d · 펀드 %d · 해외 %d (/wst us)
+启动时本地报价 	Saved quotes 	Lokale Kurse 	Cours locaux 	Precios locales 	Cotações locais 	Prezzi locali 	Котировки в кэше 	저장된 시세 
+ 条	 	 	 	 	 	 	 	 
+  |cff73dec1/wstock 面板 · /wst az 交易所 · /wst help 命令|r	  /wst · /wst az · /wst lang · /wst help	  /wst · /wst az · /wst lang · /wst help	  /wst · /wst az · /wst lang · /wst help	  /wst · /wst az · /wst lang · /wst help	  /wst · /wst az · /wst lang · /wst help	  /wst · /wst az · /wst lang · /wst help	  /wst · /wst az · /wst lang · /wst help	  /wst · /wst az · /wst lang · /wst help
+公会	Guild	Gilde	Guilde	Hermandad	Guilda	Gilda	Гильдия	길드
+小队	Party	Gruppe	Groupe	Grupo	Grupo	Gruppo	Группа	파티
+团队	Raid	Schlachtzug	Raid	Banda	Raide	Incursione	Рейд	공격대
+私聊	Whisper	Flüstern	Chuchoter	Susurro	Sussurro	Sussurro	Шёпот	귓속말
+ · 回复“关闭”停用所有频道对你的自动回复，回“开启”恢复	 · Reply STOP to mute all quotes, START to resume.	 · STOP für alle Kurse aus, START für ein.	 · STOP coupe tous les cours, START les réactive.	 · Responde STOP para silenciar todo, START para volver.	 · STOP silencia tudo, START reativa.	 · STOP disattiva tutte le quote, START le riattiva.	 · STOP отключит все ответы, START вернёт их.	 · STOP 답장으로 모든 시세 끄기, START로 다시 켜기
+未开启	off	aus	non	no	não	no	выкл.	꺼짐
+客户端已暂停	Blocked	Blockiert	Bloqué	Bloqueado	Bloqueado	Bloccato	Блокировка	차단됨
+已开启	On	An	Actif	Sí	Sim	Sì	Вкл.	켜짐
+密我查价	DM	Direkt	MP	Privado	Direto	Diretto	ЛС	귓속말
+暂停	 paused	 pausiert	 en pause	 en pausa	 em pausa	 in pausa	 пауза	 중지
+开	 on	 an	 oui	 sí	 sim	 sì	 вкл.	 켜짐
+关	 off	 aus	 non	 no	 não	 no	 выкл.	 꺼짐
+最近处理 	Latest 	Zuletzt 	Dernier 	Último 	Último 	Ultimo 	Последнее 	최근 
+ · 排队 	 · Queued 	 · Wartend 	 · En file 	 · En cola 	 · Na fila 	 · In coda 	 · В очереди 	 · 대기 
+最近处理  	Latest 	Zuletzt 	Dernier 	Último 	Último 	Ultimo 	Последнее 	최근 
+全部来源	All sources	Alle Quellen	Toutes sources	Todas las fuentes	Todas as fontes	Tutte le fonti	Все источники	모든 채널
+公会、小队、团队	Guild / Party / Raid	Gilde / Gruppe / Raid	Guilde / Groupe / Raid	Hermandad / Grupo / Banda	Guilda / Grupo / Raide	Gilda / Gruppo / Raid	Гильдия / Группа / Рейд	길드 / 파티 / 공격대
+查价	 · 	 · 	 · 	 · 	 · 	 · 	 · 	 · 
+已开启，只私聊提问者。	On. Replies by whisper only.	An. Nur per Flüstern.	Actif. En privé uniquement.	Activo. Solo por susurro.	Ativo. Só por sussurro.	Attivo. Solo sussurri.	Вкл. Только лично.	켜짐. 귓속말로만 답합니다.
+已关闭。	Off.	Aus.	Inactif.	Desactivado.	Desativado.	Disattivato.	Выкл.	꺼짐.
+没有可私聊的提问者。	No valid recipient.	Kein gültiger Empfänger.	Aucun destinataire valide.	Sin destinatario válido.	Sem destinatário válido.	Nessun destinatario valido.	Нет получателя.	받는 사람이 없습니다.
+有多个同名品种，请指定六位代码或带交易所的代码。	Ambiguous. Use a full ticker.	Mehrdeutig. Börsenkürzel angeben.	Plusieurs résultats. Précisez le code.	Varios resultados. Usa el código completo.	Vários resultados. Use o código completo.	Più risultati. Usa il codice completo.	Уточните код с биржей.	종목 코드를 입력하세요.
+当前没有可准备的报价。	No quote to draft.	Kein Kurs für Entwurf.	Aucun cours disponible.	Sin precio disponible.	Sem cotação disponível.	Nessun prezzo disponibile.	Нет курса для черновика.	시세가 없습니다.
+无法确认私聊全名，未填入报价。	Recipient unverified. Draft empty.	Empfänger unklar. Entwurf leer.	Destinataire non vérifié. Brouillon vide.	Destinatario sin verificar. Borrador vacío.	Destinatário incerto. Rascunho vazio.	Destinatario incerto. Bozza vuota.	Адресат не подтверждён. Черновик пуст.	대상이 확인되지 않아 입력하지 않았습니다.
+ 输入 /wst reply 准备私聊草稿，按回车确认。	 /wst reply to draft a whisper.	 /wst reply für Entwurf.	 /wst reply pour préparer un MP.	 /wst reply para preparar un susurro.	 /wst reply para preparar um sussurro.	 /wst reply per una bozza.	 /wst reply для черновика.	 /wst reply 로 귓속말 준비
+客户端阻止了自动私聊，已暂停此来源。	Whisper blocked. Source paused.	Flüstern blockiert. Quelle pausiert.	Envoi bloqué. Source en pause.	Susurro bloqueado. Origen en pausa.	Sussurro bloqueado. Origem em pausa.	Sussurro bloccato. Fonte in pausa.	Шёпот заблокирован. Источник на паузе.	귓속말 차단. 해당 채널 일시 중지.
+已尝试发送，等待私聊回显	Waiting for outgoing whisper	Warte auf Bestätigung	En attente de l’écho privé	Esperando eco del susurro	Aguardando eco do sussurro	Attesa conferma locale	Ждём эхо шёпота	보낸 귓속말 확인 중
+客户端未接受私聊，已暂停此来源。	Whisper blocked. Source paused.	Flüstern blockiert. Quelle pausiert.	Envoi bloqué. Source en pause.	Susurro bloqueado. Origen en pausa.	Sussurro bloqueado. Origem em pausa.	Sussurro bloccato. Fonte in pausa.	Шёпот заблокирован. Источник на паузе.	귓속말 차단. 해당 채널 일시 중지.
+没有收到私聊回显，已取消该玩家的排队	No echo. Recipient queue cleared.	Kein Echo. Anfragen gelöscht.	Pas d’écho. File du joueur vidée.	Sin eco. Cola del jugador vaciada.	Sem eco. Fila do jogador limpa.	Nessuna eco. Coda del giocatore vuota.	Нет эха. Очередь игрока очищена.	응답 확인 안 됨. 해당 플레이어 대기열 비움.
+没有收到私聊回显，未向频道补发。输入 /wst reply 可准备私聊草稿。	No whisper echo. Nothing posted. /wst reply for a draft.	Kein Echo. Kein Kanalbeitrag. /wst reply für Entwurf.	Aucun écho ni envoi public. Brouillon avec /wst reply.	Sin eco ni envío al canal. Borrador con /wst reply.	Sem eco nem envio público. Rascunho com /wst reply.	Nessuna eco o invio pubblico. Bozza con /wst reply.	Нет эха. В чат ничего не отправлено. Черновик /wst reply.	귓속말 확인 안 됨. 채널로 전송하지 않음. 초안 /wst reply
+等待过久或频道已变更，已取消	Expired or group changed	Abgelaufen oder Gruppenwechsel	Délai ou changement de groupe	Expiró o cambió el grupo	Expirou ou o grupo mudou	Scaduto o gruppo cambiato	Истёк срок или сменилась группа	시간 초과 또는 그룹 변경
+暂无可用报价	No quote	Kein Kurs	Indisponible	Sin precio	Sem preço	Nessun dato	Нет цены	시세 없음
+同股冷却还剩 	Cooldown 	Wartezeit 	Délai 	Espera 	Espera 	Attesa 	Задержка 	재요청 대기 
+ 秒	 s	 s	 s	 s	 s	 s	 s	 s
+已在等待队列中，合并重复请求	Duplicate already queued	Schon in Warteliste	Déjà en file	Ya en cola	Já na fila	Già in coda	Уже в очереди	이미 대기 중
+等待队列已满	Queue full	Warteliste voll	File pleine	Cola llena	Fila cheia	Coda piena	Очередь полна	대기열 가득 참
+客户端无法安排延迟回复	Timer unavailable	Kein Timer	Minuteur indisponible	Sin temporizador	Sem temporizador	Timer non disponibile	Нет таймера	타이머 없음
+已排队，等待发言间隔	Queued for whisper	Flüstern vorgemerkt	MP en file	Susurro en cola	Sussurro na fila	Sussurro in coda	Шёпот в очереди	귓속말 대기 중
+ 已排队，将私聊提问者。	 queued for whisper.	 vorgemerkt.	 en file privée.	 en cola privada.	 na fila privada.	 in coda privata.	 в очереди.	 귓속말 대기 중.
+无法确认提问者全名，已跳过	Recipient unknown. Skipped.	Empfänger unbekannt. Übersprungen.	Destinataire inconnu. Ignoré.	Receptor desconocido. Omitido.	Destinatário incerto. Ignorado.	Destinatario incerto. Ignorato.	Адресат неизвестен. Пропуск.	대상 확인 실패. 건너뜀.
+已收到私聊回显	Outgoing whisper seen	Flüstern im Chat bestätigt	Écho privé reçu	Eco de susurro recibido	Eco de sussurro recebido	Eco del sussurro ricevuta	Получено эхо шёпота	보낸 귓속말 확인됨
+关闭	Close	Zu	Fermer	Cerrar	Fechar	Chiudi	Закрыть	닫기
+开启	Enable	An	Activer	Activar	Ativar	Attiva	Вкл.	켜기
+当前角色的	 	 	 	 	 	 	 	 
+回复未开启。输入 /wst 	 off · /wst 	 aus · /wst 	 inactif · /wst 	 inactivo · /wst 	 inativo · /wst 	 inattivo · /wst 	 выкл. · /wst 	 꺼짐 · /wst 
+ on 开启。	 on	 on	 on	 on	 on	 on	 on	 on
+查价已暂停。输入 /wst chat 查看设置。	 paused · /wst chat	 pausiert · /wst chat	 en pause · /wst chat	 en pausa · /wst chat	 em pausa · /wst chat	 in pausa · /wst chat	 на паузе · /wst chat	 중지 · /wst chat
+行情时间（北京时间） 	Time (UTC+8) 	Zeit (UTC+8) 	Heure (UTC+8) 	Hora (UTC+8) 	Hora (UTC+8) 	Ora (UTC+8) 	Время (UTC+8) 	시각 (UTC+8) 
+来源：本机补查	Local source	Lokale Quelle	Source locale	Fuente local	Fonte local	Fonte locale	Локальный источник	로컬 시세
+当前快照没有该品种的报价。	No quote in this snapshot.	Kein Kurs in diesem Stand.	Cours absent de cet instantané.	Sin precio en estos datos.	Sem preço neste lote.	Prezzo assente dai dati.	В снимке нет цены.	시세 데이터가 없습니다.
+单发 	Send alone 	Einzeln 	Seul 	Solo 	Só 	Solo 	Отдельно 	단독 전송 
+ 或 $	 / $	 / $	 / $	 / $	 / $	 / $	 / $	 / $
+ 或 US:	 / US:	 / US:	 / US:	 / US:	 / US:	 / US:	 / US:	 / US:
+聊天查询  	Ask in chat 	Im Chat 	Demande 	Consulta 	Consulta 	Richiesta 	Запрос 	채팅 조회 
+Shift+左键点击〔行情〕加入自选  ·  /wstock 打开面板	Shift-click a quote link to watch · /wst opens the panel	Umschalt-Klick zum Merken · /wst öffnet die Liste	Maj-clic pour suivre · /wst ouvre le panneau	Mayús-clic para seguir · /wst abre el panel	Shift-clique para seguir · /wst abre o painel	Maiusc-clic per seguire · /wst apre il pannello	Shift-клик в список · /wst открывает панель	Shift+클릭으로 관심 목록 추가 · /wst 패널
+等待今日定价，旧报价禁止交易。	Waiting for today’s fix. Trading paused.	Neuer Tageskurs fehlt. Handel pausiert.	Cours du jour absent. Échanges en pause.	Falta el precio de hoy. Operaciones en pausa.	Sem preço de hoje. Negociação suspensa.	Prezzo di oggi assente. Scambi sospesi.	Ждём курс дня. Сделки приостановлены.	오늘 가격 대기 중. 거래 중지.
+角色信息尚未就绪。	Character not ready.	Charakter fehlt.	Personnage indisponible.	Personaje no disponible.	Personagem indisponível.	Personaggio non disponibile.	Персонаж недоступен.	캐릭터 정보 대기 중.
+没有可卖出的持仓。	Nothing to sell.	Kein Bestand.	Rien à vendre.	Nada para vender.	Nada a vender.	Nulla da vendere.	Нечего продавать.	매도 수량 없음.
+请重新选择买价或卖价。	Select a price again.	Kurs erneut wählen.	Resélectionnez un prix.	Elige un precio de nuevo.	Escolha o preço novamente.	Riseleziona il prezzo.	Выберите цену заново.	가격을 다시 선택하세요.
+请输入 1 至 9999999 的整数数量。	Enter 1–9,999,999 whole units.	Ganze Zahl von 1 bis 9999999.	Entrez un entier de 1 à 9999999.	Usa un entero de 1 a 9999999.	Use um inteiro de 1 a 9999999.	Usa un intero da 1 a 9999999.	Введите целое число от 1 до 9999999.	1~9999999 사이의 정수를 입력하세요.
+报价或角色已变更，请重新选价确认。	Price or character changed. Select again.	Kurs oder Charakter geändert. Neu wählen.	Prix ou personnage modifié. Resélectionnez.	Cambió el precio o personaje. Elige de nuevo.	Preço ou personagem mudou. Escolha de novo.	Prezzo o personaggio cambiato. Riseleziona.	Цена или герой изменились. Выберите заново.	가격 또는 캐릭터 변경. 다시 선택하세요.
+可用模拟金币不足。	Not enough simulated gold.	Nicht genug Spielkapital.	Or fictif insuffisant.	Falta oro simulado.	Ouro simulado insuficiente.	Oro simulato insufficiente.	Мало виртуального золота.	모의 골드 부족.
+可卖数量不足。	Not enough units.	Bestand zu klein.	Quantité insuffisante.	Cantidad insuficiente.	Quantidade insuficiente.	Quantità insufficiente.	Мало активов.	보유 수량 부족.
+金额超出可结算范围。	Amount too large.	Betrag zu groß.	Montant trop élevé.	Importe excesivo.	Valor excessivo.	Importo eccessivo.	Слишком большая сумма.	금액 한도 초과.
+模拟买入 	Sim buy 	Sim-Kauf 	Achat fictif 	Compra sim. 	Compra sim. 	Acquisto sim. 	Вирт. покупка 	모의 매수 
+模拟卖出 	Sim sell 	Sim-Verkauf 	Vente fictive 	Venta sim. 	Venda sim. 	Vendita sim. 	Вирт. продажа 	모의 매도 
+，成交 	 · 	 · 	 · 	 · 	 · 	 · 	 · 	 · 
+ 模拟金，手续费 0。	 G · 0%	 G · 0%	 G · 0%	 G · 0%	 G · 0%	 G · 0%	 G · 0%	 G · 0%
+海外	Global	Welt	Monde	Global	Global	Mondo	Мир	해외
+ 已加入个人自选。	 added.	 hinzugefügt.	 ajouté.	 añadido.	 adicionado.	 aggiunto.	 добавлено.	 추가됨.
+ 已在个人自选中。	 already watched.	 bereits gemerkt.	 déjà suivi.	 ya en la lista.	 já na lista.	 già in lista.	 уже в списке.	 이미 추가됨.
+ /wstock 查看	 · /wst	 · /wst	 · /wst	 · /wst	 · /wst	 · /wst	 · /wst	 · /wst
+暂无报价	No quote	Kein Kurs	Indisponible	Sin precio	Sem preço	Nessun dato	Нет цены	시세 없음
+已停用	Expired	Abgelaufen	Expiré	Vencido	Vencido	Scaduto	Истёк	만료
+08:00 定价	08:00 UTC+8	08:00 UTC+8	08:00 UTC+8	08:00 UTC+8	08:00 UTC+8	08:00 UTC+8	08:00 UTC+8	08:00 UTC+8
+%.4f 金	%.4f G	%.4f G	%.4f G	%.4f G	%.4f G	%.4f G	%.4f G	%.4f G
+收盘 	Close 	Schluss 	Clôture 	Cierre 	Fecho 	Fine 	Закр. 	마감 
+缓存 	Saved 	Cache 	Cache 	Caché 	Cache 	Cache 	Кэш 	저장 
+   自选 	 · 	 · 	 · 	 · 	 · 	 · 	 · 	 · 
+真实股票	Real markets	Börsenkurse	Marchés réels	Mercados reales	Mercados reais	Mercati reali	Рынки	실제 시세
+艾泽拉斯交易所	Azeroth Exchange	Börse von Azeroth	Bourse d’Azeroth	Bolsa de Azeroth	Bolsa de Azeroth	Borsa di Azeroth	Биржа Азерота	아제로스 거래소
+模拟  ·  	Sim · 	Sim · 	Sim · 	Sim · 	Sim · 	Sim · 	Sim · 	Sim · 
+ 定价	 UTC+8	 UTC+8	 UTC+8	 UTC+8	 UTC+8	 UTC+8	 UTC+8	 UTC+8
+模拟  ·  等待定价	Sim · Pending	Sim · Offen	Sim · Attente	Sim · En espera	Sim · Pendente	Sim · Attesa	Сим · Ждём	모의 · 대기
+暂无自选，点击此处打开面板添加	Empty. Click to add a ticker.	Leer. Klicken zum Hinzufügen.	Vide. Cliquez pour ajouter.	Vacía. Haz clic para añadir.	Vazia. Clique para adicionar.	Vuota. Clicca per aggiungere.	Пусто. Нажмите для добавления.	클릭하여 관심 종목 추가
+左键打开   ·   	Click to open · 	Klick öffnet · 	Clic pour ouvrir · 	Clic para abrir · 	Clique para abrir · 	Clic per aprire · 	Клик открыть · 	클릭 열기 · 
+右键取消常驻	Right-click to unpin	Rechtsklick löst	Clic droit pour détacher	Clic derecho para soltar	Clique direito solta	Clic destro sgancia	ПКМ открепить	우클릭 고정 해제
+浮球右键常驻	Right-click orb to pin	Rechtsklick fixiert	Clic droit pour fixer	Clic derecho para fijar	Clique direito fixa	Clic destro fissa	ПКМ закрепить	우클릭 고정
+   ·   浮球滚轮翻页	 · Wheel	 · Mausrad	 · Molette	 · Rueda	 · Roda	 · Rotella	 · Колесо	 · 휠
+   ·   Shift+拖动	 · Shift + drag	 · Umschalt + ziehen	 · Maj + glisser	 · Mayús + arrastrar	 · Shift + arrastar	 · Maiusc + trascina	 · Shift + мышь	 · Shift + 드래그
+已找回旧版隐藏的浮球并固定自选小窗。按住 Shift 拖动浮球可移位。	Orb restored. Shift-drag to move.	Kugel wieder da. Mit Umschalt ziehen.	Bulle rétablie. Maj-glisser pour déplacer.	Icono restaurado. Mayús y arrastra.	Ícone restaurado. Shift e arraste.	Icona ripristinata. Maiusc e trascina.	Кнопка восстановлена. Перетащите с Shift.	아이콘 복원됨. Shift로 이동하세요.
+置顶	To top	Hoch	En tête	Arriba	Topo	In cima	Вверх	맨 위
+移除	Remove	Löschen	Retirer	Quitar	Remover	Rimuovi	Убрать	삭제
+加入自选	Watch	Merken	Suivre	Seguir	Seguir	Segui	В список	관심 추가
+返回行情	Back	Zurück	Retour	Volver	Voltar	Indietro	Назад	돌아가기
+模拟金   ·   零手续费   ·   总点差 0.2%	Sim G · Fee 0 · Spread 0.2%	Sim G · Kosten 0 · Spread 0,2%	Or fictif · Frais 0 · Écart 0,2 %	Sim · Tarifa 0 · Margen 0,2%	Sim · Taxa 0 · Spread 0,2%	Sim · Costi 0 · Spread 0,2%	Вирт. · Сбор 0 · Спред 0,2%	모의 골드 · 수수료 0 · 스프레드 0.2%
+势力行情	Factions	Fraktionen	Factions	Facciones	Facções	Fazioni	Фракции	진영 시세
+我的模拟盘	Portfolio	Depot	Portefeuille	Cartera	Carteira	Portafoglio	Портфель	모의 계좌
+成交记录	Trades	Umsätze	Historique	Operaciones	Operações	Operazioni	Сделки	거래 기록
+自动打开	Auto-open	Auto-Öffnen	Ouverture auto	Apertura auto.	Abrir auto.	Apertura auto	Автооткрытие	자동 열기
+上一页	Prev	Zurück	Préc.	Ant.	Ant.	Prec.	Назад	이전
+下一页	Next	Weiter	Suiv.	Sig.	Próx.	Succ.	Далее	다음
+自选	Watch	Merken	Suivi	Lista	Lista	Lista	Список	관심
+数量	Qty	Anz.	Qté	Cant.	Qtd.	Qtà	Кол.	수량
+模拟成交总额 	Sim total 	Sim-Wert 	Total fictif 	Total sim. 	Total sim. 	Totale sim. 	Сумма 	모의 합계 
+ 金	 G	 G	 G	 G	 G	 G	 G	 G
+   ·   手续费 0   ·   定价 	 · Fee 0 · Fix 	 · Gebühr 0 · Kurs 	 · Frais 0 · Cours 	 · Tarifa 0 · Precio 	 · Taxa 0 · Preço 	 · Costi 0 · Prezzo 	 · Сбор 0 · Курс 	 · 수수료 0 · 가격 
+确认模拟买入	Confirm buy	Kauf bestätigen	Confirmer achat	Confirmar compra	Confirmar compra	Conferma acquisto	Купить	매수 확인
+取消	Cancel	Abbruch	Annuler	Cancelar	Cancelar	Annulla	Отмена	취소
+乘坐飞行点航班	Flight path	Flugroute	Trajet aérien	Ruta de vuelo	Rota de voo	Rotta aerea	Перелёт	비행 경로
+登机后打开交易所，普通飞行坐骑不触发。	Opens on flight paths, not on flying mounts.	Nur auf Flugrouten, nicht auf Flugreittieren.	Sur les trajets aériens, hors montures volantes.	Solo en rutas de vuelo, sin monturas voladoras.	Apenas em rotas de voo, sem montarias voadoras.	Solo sulle rotte aeree, escluse le cavalcature.	Только на маршрутах, без личного транспорта.	비행 경로 이용 시에만 열립니다.
+坐船	Boat	Schiff	Bateau	Barco	Barco	Nave	Корабль	선박
+仅在客户端明确报告船上区域时触发，部分航线无法识别。	Requires a ship zone reported by the game. Some routes lack one.	Nur bei erkannter Schiffszone. Manche Routen fehlen.	Si le jeu détecte le bateau. Certains trajets sont exclus.	Solo si el juego reconoce la zona del barco.	Só se o jogo detectar a área do barco.	Solo se il gioco riconosce la zona della nave.	Только если игра сообщает о посадке на корабль.	게임에서 선박 구역을 감지해야 합니다.
+专业制造	Crafting	Herstellung	Artisanat	Fabricación	Criação	Creazione	Ремесло	제작
+开始制作配方时打开，单独打开专业窗口不会触发。	Opens when crafting starts, not when viewing recipes.	Öffnet sich beim Herstellen, nicht beim Durchsuchen.	À la fabrication, pas à la lecture des recettes.	Al fabricar, no al consultar recetas.	Ao criar, não ao ver receitas.	All’avvio della creazione, non sfogliando le ricette.	При создании предмета, не при просмотре рецептов.	제작을 시작하면 열립니다. 목록 열기는 제외됩니다.
+已打开其他页面时保持当前页面。手动关闭后，本次行程不再弹出。	Keeps your current page. Close once to hide for the rest of the trip.	Aktuelle Ansicht bleibt. Schließen gilt für die ganze Fahrt.	La page actuelle reste ouverte. Fermer vaut pour le trajet.	Se conserva la vista. Al cerrar se oculta durante el viaje.	Mantém a tela atual. Feche para ocultar até o fim da viagem.	La pagina resta aperta. Chiudi per nascondere fino all’arrivo.	Текущая вкладка сохранится. Закрытие действует до конца пути.	현재 화면을 유지합니다. 닫으면 이번 이동 중 다시 열리지 않습니다.
+已关闭	Off	Aus	Inactif	No	Não	No	Выкл.	꺼짐
+势力	Faction	Fraktion	Faction	Facción	Facção	Fazione	Фракция	진영
+成交时间	Time	Zeit	Heure	Hora	Hora	Ora	Время	시각
+方向	Side	Art	Sens	Tipo	Tipo	Tipo	Тип	종류
+数量 × 成交价 = 总额	Qty × Price = Total	Stück × Kurs = Wert	Qté × Prix = Total	Cant. × Precio = Total	Qtd. × Preço = Total	Qtà × Prezzo = Totale	Кол. × Цена = Сумма	수량 × 가격 = 합계
+我的持仓	Positions	Bestand	Positions	Posiciones	Posições	Posizioni	Позиции	보유 종목
+持有数量	Units	Anzahl	Quantité	Cantidad	Qtd.	Quantità	Кол-во	보유량
+浮动盈亏	Open P/L	Offen +/−	P/L latent	G/P abierta	G/P aberto	P/L aperto	Доход	평가 손익
+买入价	Buy	Kauf	Achat	Compra	Compra	Acquisto	Покупка	매수가
+卖出价	Sell	Verkauf	Vente	Venta	Venda	Vendita	Продажа	매도가
+势力 / 代码	Faction / ID	Fraktion / ID	Faction / ID	Facción / ID	Facção / ID	Fazione / ID	Фракция / ID	진영 / 코드
+今日定价	Daily fix	Tageskurs	Prix du jour	Precio	Preço	Prezzo	Курс дня	오늘 가격
+日涨跌	Day %	Tag %	Jour %	Día %	Dia %	Oggi %	День %	일간 %
+买入	Buy	Kauf	Achat	Compra	Compra	Acquisto	Купить	매수
+卖出	Sell	Verkauf	Vente	Venta	Venda	Vendita	Продать	매도
+待定价	Pending	Offen	Attente	En espera	Pendente	Attesa	Ждём	대기 중
+暂停买入	Buy off	Gesperrt	Suspendu	Pausa	Pausa	Sospeso	Закрыто	매수 중지
+暂停卖出	Sell off	Gesperrt	Suspendu	Pausa	Pausa	Sospeso	Закрыто	매도 중지
+移出自选	Unwatch	Entfernen	Retirer	Quitar	Remover	Rimuovi	Убрать	관심 삭제
+还没有模拟成交记录	No trades yet	Noch keine Umsätze	Aucune opération	Sin operaciones	Sem operações	Nessuna operazione	Сделок пока нет	거래 기록 없음
+暂时没有持仓，可前往势力行情选择买入价	No positions. Pick a buy price under Factions.	Keine Positionen. Bei Fraktionen Kaufpreis wählen.	Aucune position. Choisissez un achat dans Factions.	Sin posiciones. Elige un precio en Facciones.	Sem posições. Escolha um preço em Facções.	Nessuna posizione. Scegli un prezzo in Fazioni.	Нет позиций. Выберите цену покупки во фракциях.	보유 종목 없음. 진영 시세에서 매수가를 선택하세요.
+累计已实现盈亏  	Realized P/L 	Realisiert 	P/L réalisé 	G/P realizada 	G/P realizado 	P/L realizzato 	Прибыль 	실현 손익 
+总资产  	Assets 	Vermögen 	Actif 	Activos 	Ativos 	Attivo 	Активы 	자산 
+    总盈亏  	 · Total P/L 	 · Gesamt 	 · P/L total 	 · G/P total 	 · G/P total 	 · P/L totale 	 · Итог 	 · 총 손익 
+可用模拟金  	Cash (sim) 	Sim-Gold 	Or fictif 	Oro sim. 	Ouro sim. 	Oro sim. 	Вирт. золото 	모의 잔액 
+等待当前角色信息	Waiting for character	Charakter wird geladen	Chargement du personnage	Esperando personaje	Aguardando personagem	Attendo il personaggio	Загрузка персонажа	캐릭터 대기 중
+定价或角色已变更，原订单已取消，请重新选价。	Price or character changed. Order cancelled.	Kurs oder Charakter geändert. Auftrag storniert.	Prix ou personnage modifié. Ordre annulé.	Precio o personaje distinto. Orden cancelada.	Preço ou personagem mudou. Ordem cancelada.	Prezzo o personaggio cambiato. Ordine annullato.	Изменение цены или героя. Заявка отменена.	가격 또는 캐릭터 변경. 주문 취소.
+确认模拟	Confirm 	Bestätige 	Confirmer 	Confirmar 	Confirmar 	Conferma 	ОК · 	모의 확인 
+显示本角色最近 50 笔成交，时间为北京时间	Last 50 trades for this character · UTC+8	Letzte 50 Geschäfte · UTC+8	50 dernières opérations de ce personnage · UTC+8	Últimas 50 operaciones del personaje · UTC+8	Últimas 50 operações do personagem · UTC+8	Ultime 50 operazioni del personaggio · UTC+8	Последние 50 сделок персонажа · UTC+8	이 캐릭터의 최근 거래 50건 · UTC+8
+点击买入价或卖出价，输入数量后确认模拟交易	Pick a buy or sell price, enter units and confirm the simulated trade.	Kurs wählen, Anzahl eingeben und Simulation bestätigen.	Choisissez un prix et une quantité, puis confirmez la simulation.	Elige precio y cantidad. Confirma la operación simulada.	Escolha preço e quantidade. Confirme a simulação.	Scegli prezzo e quantità, poi conferma la simulazione.	Выберите цену и количество, затем подтвердите сделку.	매수 또는 매도가를 누르고 수량을 입력한 뒤 확인하세요.
+模拟账户仅保存在本机，不影响游戏金币。	Saved locally. Your in-game gold is never used.	Lokal gespeichert. Spielgold bleibt unberührt.	Compte local. Aucun or du jeu utilisé.	Guardado local. No usa oro del juego.	Salvo localmente. Não usa ouro do jogo.	Salvataggio locale. Nessun oro di gioco usato.	Локальное хранение. Игровое золото не используется.	로컬 저장. 게임 골드를 사용하지 않습니다.
+每日北京时间 08:00 定价   ·   到点旧价停用   ·   持仓按卖出价估值	Daily fix 08:00 UTC+8 · Old prices expire · Positions valued at sell price	Täglich 08:00 UTC+8 · Alte Kurse verfallen · Bewertung zum Verkaufskurs	Cours à 08 h UTC+8 · Anciens cours expirés · Valeur au prix de vente	Precio diario 08:00 UTC+8 · Caduca el anterior · Valor al precio de venta	Preço às 08:00 UTC+8 · Preço anterior expira · Avaliação pelo preço de venda	Prezzo alle 08:00 UTC+8 · Il precedente scade · Valore al prezzo di vendita	Курс в 08:00 UTC+8 · Старый истекает · Оценка по цене продажи	매일 08:00 UTC+8 · 이전 가격 만료 · 매도가로 평가
+常用命令	Commands	Befehle	Commandes	Comandos	Comandos	Comandi	Команды	명령어
+点击填入聊天框，修改后按回车执行	Click to edit in chat. Press Enter to run.	Klicken, bearbeiten und Eingabe drücken.	Cliquez, modifiez puis validez avec Entrée.	Haz clic, edita y pulsa Intro.	Clique, edite e pressione Enter.	Clicca, modifica e premi Invio.	Нажмите, измените и нажмите Enter.	클릭 후 채팅창에서 편집하고 Enter를 누르세요.
+查价与同步	Quotes & sync	Kurse & Sync	Cours et synchro	Precios y datos	Cotações e dados	Prezzi e dati	Цены и данные	시세 및 동기화
+按代码查行情	Look up ticker	Kurs abfragen	Voir le cours	Ver precio	Ver cotação	Cerca prezzo	Запрос по коду	코드 조회
+海外品种清单	Global list	Weltliste	Liste mondiale	Lista global	Lista global	Lista globale	Мировые рынки	해외 목록
+查看同步状态	Sync status	Sync-Status	État synchro	Estado de sinc.	Estado da sinc.	Stato dati	Синхронизация	동기화 상태
+用一次读取额度	Use one slot	1 Abruf nutzen	Utiliser 1 lot	Usar 1 carga	Usar 1 leitura	Usa 1 lettura	Занять 1 слот	1회 불러오기
+查看加载详情	Build info	Version	Version	Versión	Versão	Versione	Версия	버전 정보
+拟给提问者的私聊	Draft whisper	Entwurf	Préparer un MP	Borrador privado	Rascunho privado	Bozza privata	Черновик ЛС	귓속말 초안
+我的自选	Watchlist	Merkliste	Suivi	Mi lista	Favoritos	Preferiti	Список	관심 목록
+打开自选面板	Open watchlist	Liste öffnen	Ouvrir le suivi	Abrir lista	Abrir lista	Apri preferiti	Открыть список	목록 열기
+本角色模拟盘	My portfolio	Mein Depot	Portefeuille	Mi cartera	Minha carteira	Portafoglio	Мой портфель	내 모의 계좌
+自动打开设置	Auto-open options	Auto-Öffnen	Ouverture auto	Apertura auto.	Abertura auto.	Apertura auto	Автооткрытие	자동 열기 설정
+悬浮球与标记	Orb & tags	Kugel & Links	Bulle et liens	Icono y enlaces	Ícone e links	Icona e link	Кнопка и ссылки	아이콘 및 표시
+显示浮球	Show orb	Kugel zeigen	Afficher la bulle	Ver icono	Exibir ícone	Mostra icona	Показать кнопку	아이콘 표시
+隐藏浮球和小窗	Hide both	Beide ausblenden	Masquer les deux	Ocultar ambos	Ocultar ambos	Nascondi tutto	Скрыть оба	모두 숨기기
+固定自选小窗	Pin mini view	Fenster fixieren	Épingler	Fijar ventana	Fixar janela	Fissa finestra	Закрепить окно	작은 창 고정
+复位并找回悬浮窗	Reset position	Position zurück	Recentrer	Restablecer	Redefinir posição	Reimposta	Сброс позиции	위치 초기화
+切换队伍标记	Toggle group tags	Gruppenlinks	Liens de groupe	Enlaces de grupo	Links de grupo	Link di gruppo	Ссылки группы	그룹 표시 전환
+切换编号频道标记	Toggle channel tags	Kanallinks	Liens des canaux	Enlaces de canal	Links de canal	Link canali	Ссылки каналов	채널 표시 전환
+只回私聊  ·  单独关闭用 off	Private replies · use off to disable	Privat · mit off abschalten	MP · off pour désactiver	Susurros · off desactiva	Sussurros · off desativa	Sussurri · off disattiva	Личные ответы · off выкл.	귓속말 · off로 끄기
+私聊设置	Whispers	Flüstern	Chuchoter	Susurros	Sussurros	Sussurri	Личные	귓속말 설정
+公会提问转私聊	Guild requests	Gildenanfragen	Requêtes guilde	Hermandad	Pedidos da guilda	Richieste gilda	Из гильдии	길드 요청
+小队提问转私聊	Party requests	Gruppenanfragen	Requêtes groupe	Grupo	Pedidos do grupo	Richieste gruppo	Из группы	파티 요청
+团队提问转私聊	Raid requests	Raidanfragen	Requêtes raid	Banda	Pedidos da raide	Richieste raid	Из рейда	공격대 요청
+接受私聊查价	Whisper requests	Direktanfragen	Requêtes privées	Mensajes privados	Pedidos privados	Richieste private	Из личных	귓속말 요청
+关闭全部回复	Stop all replies	Alle stoppen	Tout arrêter	Detener todo	Parar tudo	Disattiva tutto	Отключить всё	모든 응답 끄기
+开启三频道私聊	Enable all 3 groups	Alle 3 aktivieren	Activer les 3 groupes	Activar los 3 grupos	Ativar os 3 grupos	Attiva i 3 gruppi	Включить 3 канала	세 채널 모두 켜기
+个人标记  ·  仅自己可见	Local links · only you	Lokale Links · nur für dich	Liens locaux · vous seul	Enlaces solo para ti	Links só para você	Link solo per te	Ссылки только для вас	나만 보는 시세 링크
+只私聊提问者	Whisper replies only	Nur privat antworten	Réponse privée seule	Solo por susurro	Só por sussurro	Solo in privato	Только лично	귓속말로만 답변
+全部关闭	All off	Alle aus	Tout couper	Desactivar	Desativar	Disattiva	Всё выкл.	모두 끄기
+公会标记	Guild links	Gildenlinks	Liens de guilde	Hermandad	Links da guilda	Link gilda	Ссылки гильдии	길드 링크
+小队与团队标记	Party and raid links	Gruppe und Raid	Groupe et raid	Grupo y banda	Grupo e raide	Gruppo e raid	Группа и рейд	파티 및 공격대 링크
+私聊标记	Whisper links	Private Links	Liens privés	Susurros	Links privados	Link privati	Личные ссылки	귓속말 링크
+世界等编号频道标记	Numbered channels	Nummerierte Kanäle	Canaux numérotés	Canales numerados	Canais numerados	Canali numerati	Номерные каналы	번호 채널 링크
+直接密我查价	Direct whispers	Direkte Nachrichten	Messages privés	Susurros directos	Sussurros diretos	Sussurri diretti	Личные запросы	직접 귓속말 요청
+所有报价只密提问者。私聊失败也不会发到公会、小队或团队。	Only the asker gets a whisper. Failed replies never go to group chat.	Nur der Fragende erhält die Antwort. Kein Versand in Gruppenchats.	Seul le demandeur reçoit un MP. Aucun renvoi public en cas d’échec.	Solo se susurra a quien pregunta. Nunca se reenvía al grupo.	Só quem pergunta recebe o sussurro. Sem reenvio ao grupo.	Risposta privata solo a chi chiede. Nessun invio in gruppo.	Ответ получит только автор запроса. В общий чат он не уйдёт.	질문자에게만 귓속말로 보냅니다. 실패해도 채널로 보내지 않습니다.
+对方单独发“关闭”，四个频道都停止响应该角色。单独发“开启”恢复。	Reply STOP to stop all quotes for your character. START resumes them.	STOP beendet Antworten an deinen Charakter. START aktiviert sie.	STOP coupe toutes les réponses pour votre personnage. START les réactive.	STOP silencia todo para tu personaje. START reactiva las respuestas.	STOP silencia as respostas ao personagem. START reativa.	STOP disattiva le risposte al personaggio. START le riattiva.	STOP отключает ответы персонажу везде. START включает их снова.	STOP은 해당 캐릭터의 모든 응답을 끄고 START는 다시 켭니다.
+等待查价 · 〔行情〕仅为本机标记，私聊处理结果会显示在这里。	Waiting for a query. Links are local. Whisper status will appear here.	Warte auf Anfrage. Links sind lokal. Status erscheint hier.	En attente. Les liens sont locaux. L’état du MP s’affichera ici.	Esperando consulta. Enlaces locales. Aquí verás el estado del susurro.	Aguardando consulta. Links locais. Estado do sussurro aqui.	In attesa. I link sono locali. Qui apparirà lo stato dei sussurri.	Ожидание запроса. Ссылки локальные. Здесь появится статус.	조회 대기 중. 링크는 나만 보이며 귓속말 결과가 여기에 표시됩니다.
+已开  ·  关闭	On · Disable	An · Aus	Actif · Couper	Sí · Desactivar	Sim · Desativar	Sì · Disattiva	Вкл. · Выкл.	켜짐 · 끄기
+已关  ·  开启	Off · Enable	Aus · An	Inactif · Activer	No · Activar	Não · Ativar	No · Attiva	Выкл. · Вкл.	꺼짐 · 켜기
+其他角色 · 接管	Take over	Übernehmen	Reprendre	Asumir	Assumir	Subentra	Перехватить	권한 가져오기
+暂停  ·  关闭	Paused · Off	Pause · Aus	Pause · Couper	Pausa · No	Pausa · Não	Pausa · No	Пауза · Выкл.	중지 · 끄기
+私聊间隔 	Interval 	Abstand 	Intervalle 	Intervalo 	Intervalo 	Intervallo 	Интервал 	간격 
+ 秒  ·  同一人查同一品种间隔 	 s · Same ticker and player 	 s · Gleicher Titel und Spieler 	 s · Même titre et joueur 	 s · Mismo valor y jugador 	 s · Mesmo ativo e jogador 	 s · Stesso titolo e giocatore 	 с · Один актив и игрок 	초 · 같은 사람과 종목 
+ 秒  ·  不同玩家分别回复	 s · Separate replies	 s · Einzelantworten	 s · Réponses séparées	 s · Respuestas separadas	 s · Respostas separadas	 s · Risposte separate	 с · Ответы отдельно	초 · 개별 응답
+字号	Font	Font	Taille	Letra	Fonte	Testo	Шрифт	크기
+找回悬浮窗	Restore orb	Zurücksetzen	Restaurer	Restaurar	Restaurar	Ripristina	Вернуть	위치 복구
+代码、简称或输入「海外」	Name, ticker or US	Name, Kürzel oder US	Nom, symbole ou US	Nombre, código o US	Nome, código ou US	Nome, codice o US	Имя, тикер или US	이름, 종목 코드 또는 US
+查找	Find	Suche	Chercher	Buscar	Buscar	Cerca	Найти	검색
+代码	Ticker	Kürzel	Code	Código	Código	Codice	Тикер	종목
+最新价	Last	Kurs	Dernier	Último	Último	Ultimo	Цена	현재가
+涨跌	Change	Änd.	Var.	Cambio	Var.	Var.	Изм.	등락
+北京时间	UTC+8	UTC+8	UTC+8	UTC+8	UTC+8	UTC+8	UTC+8	UTC+8
+操作	Actions	Aktionen	Actions	Acciones	Ações	Azioni	Действия	작업
+同步详情	Sync info	Sync-Info	Synchro	Detalles	Detalhes	Dettagli	Данные	동기화
+我的自选 	Watchlist 	Merkliste 	Suivi 	Mi lista 	Favoritos 	Preferiti 	Список 	관심 목록 
+搜索结果  	Results 	Treffer 	Résultats 	Resultados 	Resultados 	Risultati 	Найдено 	결과 
+自选品种  	Watchlist 	Merkliste 	Suivi 	Mi lista 	Favoritos 	Preferiti 	Список 	관심 목록 
+已加入	Added	Gemerkt	Ajouté	Añadido	Adicionado	Aggiunto	В списке	추가됨
+没有匹配的品种	No matches	Keine Treffer	Aucun résultat	Sin resultados	Sem resultados	Nessun risultato	Не найдено	검색 결과 없음
+还没有自选行情	Your watchlist is empty	Deine Liste ist leer	Votre liste est vide	Tu lista está vacía	Sua lista está vazia	Lista vuota	Список пуст	관심 목록이 비어 있습니다
+试试六位代码、公司简称或带交易所的代码	Try a ticker, a name or an exchange prefix.	Kürzel, Name oder Börsenpräfix suchen.	Essayez un nom, un code ou un préfixe de marché.	Prueba un código, un nombre o una bolsa.	Tente um código, nome ou bolsa.	Prova codice, nome o prefisso di borsa.	Введите тикер, название или код биржи.	코드, 이름 또는 거래소 접두어를 입력하세요.
+在上方输入代码或名称，点查找后加入自选	Search by ticker or name above, then select Watch.	Oben suchen und Merken wählen.	Faites une recherche puis cliquez sur Suivre.	Busca arriba y elige Seguir.	Busque acima e clique em Seguir.	Cerca in alto e scegli Segui.	Найдите актив и нажмите «В список».	위에서 검색 후 관심 추가를 누르세요.
+例如 SH000001 查上证指数，SZ000001 查平安银行	SH000001 · SZ000001 · NVDA	SH000001 · SZ000001 · NVDA	SH000001 · SZ000001 · NVDA	SH000001 · SZ000001 · NVDA	SH000001 · SZ000001 · NVDA	SH000001 · SZ000001 · NVDA	SH000001 · SZ000001 · NVDA	SH000001 · SZ000001 · NVDA
+也能按住 Shift 点击聊天里的〔行情〕直接添加	Shift-click a quote in chat to add it.	Umschalt-Klick auf den Kurs fügt ihn hinzu.	Maj-clic sur un cours pour l’ajouter.	Mayús-clic en la cotización para añadirla.	Shift-clique na cotação para adicionar.	Maiusc-clic sul prezzo per aggiungerlo.	Shift-клик по цене в чате для добавления.	채팅 시세를 Shift+클릭하여 추가하세요.
+悬停看发法  ·  $ 为美元，bp 为基点	Hover for syntax · $ USD · bp basis points	Maus darüber · $ USD · bp Basispunkte	Survolez pour l’aide · $ USD · bp points de base	Pasa el cursor · $ USD · bp puntos básicos	Passe o mouse · $ USD · bp pontos-base	Passa il mouse · $ USD · bp punti base	Наведите курсор · $ USD · bp базисные пункты	마우스로 확인 · $ USD · bp 베이시스 포인트
+同名品种分开显示，核对交易所后加入。	Check the exchange for duplicate names.	Bei gleichen Namen Börse prüfen.	Vérifiez la place des homonymes.	Verifica la bolsa si se repite el nombre.	Confira a bolsa em caso de nomes iguais.	Verifica la borsa per nomi identici.	Сверяйте биржу при совпадении имён.	이름이 같으면 거래소를 확인하세요.
+自选仅自己可见  ·  红涨绿跌  ·  橙色为缓存	Private · Red up · Green down · Amber cached	Privat · Rot steigt · Grün fällt · Orange Cache	Privé · Hausse rouge · Baisse verte · Cache orange	Privada · Sube rojo · Baja verde · Caché ámbar	Privada · Alta vermelha · Baixa verde · Cache laranja	Privato · Su rosso · Giù verde · Cache ambra	Личное · Рост красный · Спад зелёный · Кэш жёлтый	비공개 · 상승 빨강 · 하락 초록 · 저장 주황
+改为悬停	Hover only	Bei Maus	Au survol	Al pasar	Ao passar	Al passaggio	Наведение	마우스 오버
+固定小窗	Pin window	Fixieren	Épingler	Fijar	Fixar	Fissa	Закрепить	고정
+解锁浮球	Unlock orb	Freigeben	Débloquer	Desbloq.	Destravar	Sblocca	Отпереть	잠금 해제
+锁定浮球	Lock orb	Sperren	Verrouiller	Bloquear	Travar	Blocca	Запереть	잠금
+仅基础缓存	Cache only	Nur Cache	Cache seul	Solo caché	Só cache	Solo cache	Только кэш	저장값만
+末批 	Final 	Ende 	Final 	Final 	Final 	Finale 	Итог 	마지막 
+批次 	Batch 	Stand 	Lot 	Lote 	Lote 	Lotto 	Пакет 	배치 
+快照 	Snapshot 	Stand 	Instantané 	Datos 	Dados 	Dati 	Снимок 	스냅샷 
+本地缓存	Local cache	Lokaler Cache	Cache local	Caché local	Cache local	Cache locale	Локальный кэш	로컬 저장
+国内 	CN 	CN 	CN 	CN 	CN 	CN 	CN 	CN 
+海外 	US 	US 	US 	US 	US 	US 	US 	US 
+海外本地缓存	US cache	US-Cache	Cache US	Caché US	Cache EUA	Cache USA	Кэш США	해외 저장
+势力定价 	Fix 	Kurs 	Cours 	Precio 	Preço 	Prezzo 	Курс 	가격 
+等待今日定价	Waiting for fix	Kurs fehlt	Cours en attente	Esperando precio	Aguardando preço	Attesa prezzo	Ждём курс	가격 대기 중
+   ·   已用 	 · 	 · 	 · 	 · 	 · 	 · 	 · 	 · 
+   ·   下次定价 	 · Next fix 	 · Neu 	 · Prochain 	 · Próximo 	 · Próximo 	 · Prossimo 	 · Следующий 	 · 다음 가격 
+   ·   今日国内行情已收盘	 · CN closed	 · CN zu	 · CN fermé	 · CN cerrado	 · CN fechado	 · CN chiuso	 · Китай закрыт	 · 중국 마감
+   ·   下次检查 	 · Next check 	 · Prüfung 	 · Vérif. 	 · Revisión 	 · Verificar 	 · Controllo 	 · Проверка 	 · 다음 확인 
+   ·   无需读取	 · Idle	 · Inaktiv	 · En veille	 · En espera	 · Em espera	 · In attesa	 · Простой	 · 대기
+  可代替 /wstock   ·   Shift+左键点击聊天中的〔行情〕加入自选	 = /wstock · Shift-click a quote to watch	 = /wstock · Umschalt-Klick zum Merken	 = /wstock · Maj-clic pour suivre	 = /wstock · Mayús-clic para seguir	 = /wstock · Shift-clique para seguir	 = /wstock · Maiusc-clic per seguire	 = /wstock · Shift-клик в список	 = /wstock · Shift+클릭으로 관심 추가
+   ·   个人自选不会发布到聊天频道	 · Watchlist stays private	 · Merkliste bleibt privat	 · Suivi privé	 · Lista privada	 · Lista privada	 · Lista privata	 · Список виден только вам	 · 관심 목록은 비공개
+浮球和小窗已隐藏。输入 /wst reset 找回，或打开 /wst 点「找回悬浮窗」。	Orb hidden. /wst reset restores it.	Kugel aus. Zurück mit /wst reset.	Bulle masquée. Retour avec /wst reset.	Icono oculto. Usa /wst reset.	Ícone oculto. Use /wst reset.	Icona nascosta. Usa /wst reset.	Кнопка скрыта. Вернуть /wst reset.	아이콘 숨김. /wst reset 으로 복원.
+请指定唯一品种。可用 /wstock 打开面板，在搜索结果中选择。	Choose a unique ticker in /wst.	Eindeutiges Kürzel in /wst wählen.	Choisissez un code dans /wst.	Elige un código en /wst.	Escolha um código em /wst.	Scegli un codice in /wst.	Выберите код в /wst.	/wst 에서 종목을 선택하세요.
+ 已移出个人自选。	 removed.	 entfernt.	 retiré.	 eliminado.	 removido.	 rimosso.	 удалено.	 삭제됨.
+该品种不在自选中。	Not on watchlist.	Nicht gemerkt.	Non suivi.	No está en la lista.	Fora da lista.	Fuori lista.	Нет в списке.	관심 목록에 없음.
+已开启聊天日志。请启动本机播报助手。	Chat logging on.	Chatprotokoll an.	Journal activé.	Registro activado.	Registro ativo.	Registro attivo.	Запись чата вкл.	채팅 기록 켜짐.
+已关闭聊天日志。	Chat logging off.	Chatprotokoll aus.	Journal désactivé.	Registro desactivado.	Registro inativo.	Registro disattivato.	Запись чата выкл.	채팅 기록 꺼짐.
+已开启小队和团队标记。	Group links on.	Gruppenlinks an.	Liens de groupe actifs.	Enlaces de grupo activos.	Links de grupo ativos.	Link gruppo attivi.	Ссылки группы вкл.	그룹 링크 켜짐.
+已关闭小队和团队标记。	Group links off.	Gruppenlinks aus.	Liens de groupe coupés.	Enlaces de grupo inactivos.	Links de grupo inativos.	Link gruppo disattivati.	Ссылки группы выкл.	그룹 링크 꺼짐.
+已标注编号频道。	Channel links on.	Kanallinks an.	Liens de canal actifs.	Enlaces de canal activos.	Links de canal ativos.	Link canale attivi.	Ссылки каналов вкл.	채널 링크 켜짐.
+已关闭编号频道标注。	Channel links off.	Kanallinks aus.	Liens de canal coupés.	Enlaces de canal inactivos.	Links de canal inativos.	Link canale disattivati.	Ссылки каналов выкл.	채널 링크 꺼짐.
+读取 	Error · 	Fehler · 	Erreur · 	Error · 	Erro · 	Errore · 	Ошибка · 	오류 · 
+ 时出错，请用 /wstock status 查看加载状态。	 · /wst status	 · /wst status	 · /wst status	 · /wst status	 · /wst status	 · /wst status	 · /wst status	 · /wst status
+ 暂无报价。	 · No quote	 · Kein Kurs	 · Indisponible	 · Sin precio	 · Sem preço	 · Nessun dato	 · Нет цены	 · 시세 없음
+有多个同名品种，请用六位代码、交易所前缀或完整简称查询。	Ambiguous. Use a full ticker.	Mehrdeutig. Börsenkürzel angeben.	Plusieurs résultats. Précisez le code.	Varios resultados. Usa el código completo.	Vários resultados. Use o código completo.	Più risultati. Usa il codice completo.	Уточните код с биржей.	종목 코드를 입력하세요.
+未识别股票代码或简称。可输入 /wst 510300、/wst NVDA 或 /wst us 查看海外品种。	Unknown ticker. Try /wst 510300, /wst NVDA or /wst us.	Unbekannt. Versuche /wst 510300, /wst NVDA oder /wst us.	Code inconnu. Essayez /wst 510300, /wst NVDA ou /wst us.	Código desconocido. Prueba /wst 510300, /wst NVDA o /wst us.	Código desconhecido. Tente /wst 510300, /wst NVDA ou /wst us.	Codice ignoto. Prova /wst 510300, /wst NVDA o /wst us.	Неизвестный код. Введите /wst 510300, /wst NVDA или /wst us.	알 수 없는 코드. /wst 510300, /wst NVDA 또는 /wst us
+ · 只私聊提问者 · 	 · Whispers only · 	 · Nur flüstern · 	 · Chuchotements seuls · 	 · Solo susurros · 	 · Só sussurros · 	 · Solo sussurri · 	 · Только лично · 	 · 귓속말만 · 
+/wstock 自选面板 · add/del 代码 增删自选 · pin 常驻 · hide/show 浮球 · reset 复位	/wst · /wst add NVDA · /wst del NVDA · /wst pin · /wst reset · /wst lang	/wst · /wst add NVDA · /wst del NVDA · /wst pin · /wst reset · /wst lang	/wst · /wst add NVDA · /wst del NVDA · /wst pin · /wst reset · /wst lang	/wst · /wst add NVDA · /wst del NVDA · /wst pin · /wst reset · /wst lang	/wst · /wst add NVDA · /wst del NVDA · /wst pin · /wst reset · /wst lang	/wst · /wst add NVDA · /wst del NVDA · /wst pin · /wst reset · /wst lang	/wst · /wst add NVDA · /wst del NVDA · /wst pin · /wst reset · /wst lang	/wst · /wst add NVDA · /wst del NVDA · /wst pin · /wst reset · /wst lang
+/wst chat 私聊设置 · /wst private on 开启三频道私聊 · /wst auto off 全关 · /wst reply 私聊草稿	/wst chat · /wst private on · /wst auto off · /wst reply	/wst chat · /wst private on · /wst auto off · /wst reply	/wst chat · /wst private on · /wst auto off · /wst reply	/wst chat · /wst private on · /wst auto off · /wst reply	/wst chat · /wst private on · /wst auto off · /wst reply	/wst chat · /wst private on · /wst auto off · /wst reply	/wst chat · /wst private on · /wst auto off · /wst reply	/wst chat · /wst private on · /wst auto off · /wst reply
+等待首次查询	Awaiting first query	Erste Anfrage ausstehend	Première demande en attente	Esperando consulta	Aguardando consulta	Attesa prima richiesta	Ждём первый запрос	첫 조회 대기
+刚刚检查过，请稍后再试。	Just checked. Try later.	Gerade geprüft. Später erneut versuchen.	Déjà vérifié. Réessayez plus tard.	Comprobado. Reintenta luego.	Já verificado. Tente depois.	Già verificato. Riprova dopo.	Недавно проверено. Повторите позже.	방금 확인했습니다. 잠시 후 시도하세요.
+本次登录的按需模块已用完，保留最后报价	Slots exhausted. Keeping last quotes.	Abrufe verbraucht. Letzte Kurse bleiben.	Lots épuisés. Derniers cours conservés.	Sin cargas. Se conservan los precios.	Sem leituras. Mantendo preços anteriores.	Letture esaurite. Ultimi prezzi conservati.	Слоты исчерпаны. Сохранены прошлые цены.	슬롯 소진. 이전 가격 유지.
+客户端没有按需加载接口	On-demand loading unavailable	Kein Nachladen	Chargement indisponible	Carga no disponible	Leitura indisponível	Caricamento non disponibile	Загрузка недоступна	불러오기 미지원
+本次登录的按需模块已用完	No slots left	Keine Abrufe	Lots épuisés	Sin cargas	Sem leituras	Slot esauriti	Нет слотов	슬롯 소진
+战斗中未能读取 	Combat blocked 	Im Kampf gesperrt 	Bloqué en combat 	Bloqueado en combate 	Bloqueado em combate 	Bloccato in combattimento 	Блокировка в бою 	전투 중 차단 
+，暂用缓存	 · Cache	 · Cache	 · Cache	 · Caché	 · Cache	 · Cache	 · Кэш	 · 저장값
+加载失败 	Load failed 	Ladefehler 	Échec 	Error de carga 	Erro de leitura 	Errore dati 	Сбой загрузки 	불러오기 실패 
+数据尚未写入或校验失败，保留缓存	No valid update. Using saved prices.	Keine gültigen Daten. Cache aktiv.	Aucune mise à jour valide. Cache utilisé.	Sin datos válidos. Se usa caché.	Sem dados válidos. Usando cache.	Nessun dato valido. Uso cache.	Нет новых данных. Используем кэш.	새 데이터 없음. 저장값 사용.
+批次时间异常，保留缓存	Invalid batch. Cache kept.	Ungültiger Stand. Cache bleibt.	Lot invalide. Cache conservé.	Lote inválido. Se usa caché.	Lote inválido. Cache mantido.	Lotto non valido. Cache attiva.	Неверный пакет. Кэш сохранён.	시각 오류. 저장값 유지.
+势力定价时间异常，保留缓存	Invalid fix. Cache kept.	Kursdatum ungültig. Cache bleibt.	Fixation invalide. Cache conservé.	Precio diario inválido. Se usa caché.	Preço diário inválido. Cache mantido.	Prezzo non valido. Cache attiva.	Неверное время курса. Кэш сохранён.	기준가 시각 오류. 저장값 유지.
+海外行情批次异常，保留缓存	Invalid global batch. Cache kept.	Auslandsdaten ungültig. Cache bleibt.	Lot mondial invalide. Cache conservé.	Lote global inválido. Se usa caché.	Lote global inválido. Cache mantido.	Lotto globale non valido. Cache attiva.	Неверный пакет США. Кэш сохранён.	해외 데이터 오류. 저장값 유지.
+忽略较早的快照	Older snapshot ignored	Ältere Daten ignoriert	Ancien lot ignoré	Datos antiguos omitidos	Dados antigos ignorados	Dati precedenti ignorati	Старые данные пропущены	오래된 데이터 무시
+（北京）	 (UTC+8)	 (UTC+8)	 (UTC+8)	 (UTC+8)	 (UTC+8)	 (UTC+8)	 (UTC+8)	 (UTC+8)
+ · 战斗中读取成功	 · Loaded in combat	 · Im Kampf geladen	 · Chargé en combat	 · Cargado en combate	 · Lido em combate	 · Caricato in battaglia	 · Загружено в бою	 · 전투 중 불러옴
+尚未成功	None yet	Noch nie	Aucun	Ninguna	Nenhuma	Nessuno	Нет	없음
+ · 本机写入 	 · Written 	 · Lokal 	 · Écrit 	 · Guardado 	 · Salvo 	 · Salvato 	 · Запись 	 · 저장 
+ 后有查询时读取	 on request	 bei Anfrage	 sur demande	 a petición	 sob demanda	 su richiesta	 по запросу	 이후 요청 시
+下次查询时可读取	Ready on request	Bereit auf Anfrage	Prêt sur demande	Listo a petición	Pronto sob demanda	Pronto su richiesta	Готово по запросу	다음 요청 시 가능
+模块已用完	No slots left	Keine Abrufe	Lots épuisés	Sin cargas	Sem leituras	Slot esauriti	Нет слотов	슬롯 소진
+脱战后自动补读	Retry after combat	Nach Kampf erneut	Après le combat	Tras el combate	Após o combate	Dopo il combattimento	Повтор после боя	전투 후 재시도
+上次读取 	Last read 	Letzter Abruf 	Lecture 	Lectura 	Leitura 	Lettura 	Чтение 	마지막 읽기 
+（北京时间）	 (UTC+8)	 (UTC+8)	 (UTC+8)	 (UTC+8)	 (UTC+8)	 (UTC+8)	 (UTC+8)	 (UTC+8)
+已读到登录后写入的数据	Post-login update loaded	Neue Daten seit Login	Mise à jour après connexion	Actualizado tras entrar	Atualizado após entrar	Aggiornato dopo l’accesso	Обновлено после входа	접속 후 새 데이터 확인
+等待登录后新数据	No new data since login	Keine Daten seit Login	Aucune nouveauté depuis la connexion	Sin cambios desde el inicio	Sem atualização desde a entrada	Nessun dato dopo l’accesso	Нет обновлений после входа	접속 후 새 데이터 대기
+ 条报价	 quotes	 Kurse	 cours	 precios	 cotações	 prezzi	 котировок	개 시세
+按需加载 %d/%d · %s%s · %s	%d/%d · %s%s · %s	%d/%d · %s%s · %s	%d/%d · %s%s · %s	%d/%d · %s%s · %s	%d/%d · %s%s · %s	%d/%d · %s%s · %s	%d/%d · %s%s · %s	%d/%d · %s%s · %s
+本次读取次数已用完	No slots left	Keine Abrufe	Lots épuisés	Sin cargas	Sem leituras	Slot esauriti	Нет слотов	슬롯 소진
+脱战后更新	Retry after combat	Nach Kampf erneut	Après le combat	Tras el combate	Após o combate	Dopo il combattimento	Повтор после боя	전투 후 재시도
+仅本地缓存	Cache only	Nur Cache	Cache seul	Solo caché	Só cache	Solo cache	Только кэш	저장값만
+语言	Language	Sprache	Langue	Idioma	Idioma	Lingua	Язык	언어
+跟随客户端	Use game language	Spielsprache	Langue du jeu	Idioma del juego	Idioma do jogo	Lingua di gioco	Язык игры	게임 언어 사용
+当前语言	Current language	Aktiv	Langue actuelle	Idioma actual	Idioma atual	Lingua attuale	Текущий язык	현재 언어
+没有同步行情。仍可搜索、管理自选和使用聊天标记。	No feed yet. Search, watchlists and local links still work.	Ohne Daten bleiben Suche, Merkliste und Links verfügbar.	Sans données, la recherche, le suivi et les liens restent actifs.	Sin datos aún. Búsqueda, lista y enlaces disponibles.	Sem dados. Busca, lista e links seguem ativos.	Senza dati puoi usare ricerca, lista e link.	Нет данных. Доступны поиск, списки и ссылки.	시세 없음. 검색과 관심 목록 및 링크를 사용할 수 있습니다.
+无行情数据	No price feed	Keine Kurse	Sans données	Sin precios	Sem preços	Senza dati	Нет цен	시세 없음
+界面语言	Interface language	Anzeigesprache	Langue de l’interface	Idioma de interfaz	Idioma da interface	Lingua interfaccia	Язык интерфейса	인터페이스 언어
+行情同步需要独立助手和可用的数据源。	Price updates need a separate helper and a data source.	Kursdaten benötigen eine Begleit-App und eine Datenquelle.	Les cours nécessitent un outil séparé et une source de données.	Los precios requieren un programa aparte y una fuente de datos.	As cotações exigem app separado e fonte de dados.	Per i prezzi servono app separata e fonte dati.	Для цен нужны отдельная программа и источник данных.	시세 업데이트에는 별도 도우미와 데이터 소스가 필요합니다.
+当前客户端无法访问此聊天功能。	This chat feature is unavailable.	Chatfunktion nicht verfügbar.	Fonction de discussion indisponible.	Función de chat no disponible.	Função de chat indisponível.	Funzione chat non disponibile.	Функция чата недоступна.	채팅 기능을 사용할 수 없습니다.
+切换语言不会改变自选、模拟持仓或私聊开关。	Watchlists, trades and reply settings stay unchanged.	Listen, Depot und Antworten bleiben erhalten.	Listes, opérations et réponses restent inchangées.	Se conservan listas, operaciones y respuestas.	Listas, operações e respostas não mudam.	Liste, operazioni e risposte restano invariate.	Списки, сделки и ответы не изменятся.	관심 목록, 거래, 답변 설정은 유지됩니다.
+日度参考	Daily reference	Tagesreferenz	Référence du jour	Referencia diaria	Referência diária	Riferimento giornaliero	Дневной ориентир	일일 기준
+日线 	Day 	Tag 	Jour 	Día 	Dia 	Gg 	День 	일별 
+查价帮助	Quote help	Kurshilfe	Aide aux cours	Ayuda de cotizaciones	Ajuda de cotações	Guida alle quotazioni	Справка по котировкам	시세 도움말
+帮助冷却还剩 	Help cooldown 	Hilfe wieder in 	Aide disponible dans 	Ayuda disponible en 	Ajuda disponível em 	Guida disponibile tra 	Справка доступна через 	도움말 재사용 대기 
+已对 %d 个角色停用自动回复	Characters opted out of auto-replies: %d	Automatische Antworten abbestellt: %d	Réponses désactivées pour %d personnages	Respuestas desactivadas para %d personajes	Respostas desativadas para %d personagens	Risposte disattivate per %d personaggi	Автоответы отключены для %d персонажей	자동 답변을 거부한 캐릭터 %d명
+私聊发代码或名称查行情，如 300750、宁德时代、510300 或 NVDA。	Whisper a symbol or name for a quote, e.g. 300750, 510300, NVDA or NVIDIA.	Flüstere mir ein Kürzel oder einen Namen für den Kurs, z. B. 300750, 510300, NVDA oder NVIDIA.	Envoie un code ou un nom en message privé pour obtenir le cours, par ex. 300750, 510300, NVDA ou NVIDIA.	Susúrrame un código o nombre para consultar su precio, por ejemplo 300750, 510300, NVDA o NVIDIA.	Envie um código ou nome por sussurro para consultar o preço, como 300750, 510300, NVDA ou NVIDIA.	Sussurrami un codice o un nome per la quotazione, ad esempio 300750, 510300, NVDA o NVIDIA.	Для курса пришли в личку код или название, например 300750, 510300, NVDA или NVIDIA.	시세를 확인하려면 종목 코드나 이름을 귓속말로 보내세요. 예시 300750, 510300, NVDA, NVIDIA.
+只私聊提问者。开启直接查价后，对方单独私聊“帮助”可看用法。	Whispers only. Enable direct queries so players can whisper HELP for tips.	Nur Flüstern. Bei direkten Anfragen zeigt HILFE die Anleitung.	Réponse privée. Activez les demandes directes pour accepter le mot AIDE.	Solo susurros. Activa las consultas directas para responder a AYUDA.	Só sussurros. Ative consultas diretas para responder a AJUDA.	Solo sussurri. Abilita le richieste dirette per rispondere ad AIUTO.	Только личные ответы. При включённых запросах можно написать «помощь».	질문자에게만 귓속말합니다. 직접 문의를 켜면 ‘도움말’에 답합니다.

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="462" viewBox="0 0 1080 462" role="img" aria-labelledby="title"><title id="title">把 97 个文件夹放在同一层</title><g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1080" height="462" rx="20" fill="#111d29" stroke="none" stroke-width="1"/>
+<rect x="32" y="27" width="48" height="42" rx="9" fill="#135c57" stroke="none" stroke-width="1"/>
+<text x="56" y="56" font-size="23" font-weight="700" fill="#71ead3" text-anchor="middle">01</text>
+<text x="100" y="57" font-size="27" font-weight="650" fill="#f2f7fb" text-anchor="start">把 97 个文件夹放在同一层</text>
+<text x="1044" y="55" font-size="17" font-weight="500" fill="#abc2d1" text-anchor="end">无限服示例   /   目录结构</text>
+<path d="M32 91H1048" fill="none" stroke="#3d5365" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="116" width="1016" height="54" rx="9" fill="#223445" stroke="none" stroke-width="1"/>
+<path d="M54 130h12l5 5h17v20H54Z" fill="#ffd691" fill-opacity=".22" stroke="#ffd691" stroke-width="2" stroke-linejoin="round"/>
+<path d="M54 138h34" fill="none" stroke="#ffd691" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="105" y="151" font-size="22" font-weight="600" fill="#f2f7fb" text-anchor="start">World of Warcraft   /   _forever_   /   Interface   /</text>
+<text x="546" y="151" font-size="22" font-weight="700" fill="#71ead3" text-anchor="start">AddOns</text>
+<path d="M72 170V393M72 211H100M72 269H100M72 393H100" fill="none" stroke="#3d5365" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108 198h12l5 5h17v20H108Z" fill="#71ead3" fill-opacity=".22" stroke="#71ead3" stroke-width="2" stroke-linejoin="round"/>
+<path d="M108 206h34" fill="none" stroke="#71ead3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160" y="219" font-size="23" font-weight="600" fill="#f2f7fb" text-anchor="start" font-family="Cascadia Mono, Consolas, monospace">WoWStockVoice</text>
+<path d="M108 256h12l5 5h17v20H108Z" fill="#ffd691" fill-opacity=".22" stroke="#ffd691" stroke-width="2" stroke-linejoin="round"/>
+<path d="M108 264h34" fill="none" stroke="#ffd691" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160" y="277" font-size="22" font-weight="500" fill="#f2f7fb" text-anchor="start" font-family="Cascadia Mono, Consolas, monospace">WoWStockVoice_Data01</text>
+<text x="160" y="318" font-size="21" font-weight="400" fill="#abc2d1" text-anchor="start" font-family="Cascadia Mono, Consolas, monospace">WoWStockVoice_Data02</text>
+<text x="160" y="354" font-size="27" font-weight="600" fill="#abc2d1" text-anchor="start">···</text>
+<path d="M108 380h12l5 5h17v20H108Z" fill="#ffd691" fill-opacity=".22" stroke="#ffd691" stroke-width="2" stroke-linejoin="round"/>
+<path d="M108 388h34" fill="none" stroke="#ffd691" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160" y="401" font-size="22" font-weight="500" fill="#f2f7fb" text-anchor="start" font-family="Cascadia Mono, Consolas, monospace">WoWStockVoice_Data96</text>
+<rect x="546" y="189" width="501" height="241" rx="12" fill="#1a2b3c" stroke="none" stroke-width="1"/>
+<text x="570" y="229" font-size="22" font-weight="600" fill="#71ead3" text-anchor="start">主插件  ×  1</text>
+<text x="570" y="262" font-size="20" font-weight="400" fill="#f2f7fb" text-anchor="start">打开后就能看到 WoWStockVoice.toc</text>
+<text x="570" y="310" font-size="22" font-weight="600" fill="#ffd691" text-anchor="start">按需加载模块  ×  96</text>
+<text x="570" y="344" font-size="20" font-weight="400" fill="#f2f7fb" text-anchor="start">Data01 到 Data96 与主插件并排。</text>
+<text x="570" y="397" font-size="20" font-weight="600" fill="#ffb19f" text-anchor="start">不要多套一层 ZIP 同名文件夹。</text>
+</g></svg>

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.tga binary
+*.png binary
+
+# Empty final TSV fields and spaces inside localized phrases are significant.
+WoWStockVoice/Symbols.lua whitespace=-blank-at-eol
+locales/translations.txt whitespace=-blank-at-eol
